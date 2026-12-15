@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-O6NWF3EN.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-B3W33EG5.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none}body{margin:0;background:#82c9fa;color:#fff;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;font-weight:700}canvas{position:absolute;inset:0;width:100%;height:100%}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}button:active{transform:translateY(3px)}[hidden]{display:none!important}
 #ui{position:fixed;inset:max(12px,env(safe-area-inset-top)) 0 max(10px,env(safe-area-inset-bottom));pointer-events:none;text-align:center}button,dialog,a{pointer-events:auto}#home{position:absolute;inset:0}
 #logo{position:absolute;left:50%;top:5%;transform:translateX(-50%) rotate(-5deg) skewX(-10deg);font-size:min(17.6vw,11.5vh,104px);font-weight:1000;line-height:1.16;white-space:nowrap;letter-spacing:-.04em;-webkit-text-stroke:.055em #34104b;paint-order:stroke fill;text-shadow:0 .07em #6b3384,0 .12em #30123f,0 .13em .1em #321b4f70;filter:drop-shadow(0 0 2px white)}#logo b{color:#ffe46a;font-weight:inherit}#logo:before,#logo:after{content:"";position:absolute;top:37%;height:.076em;width:.52em;background:white;box-shadow:-.17em .158em #ffd253;left:-.58em;border-radius:50%}#logo:after{left:auto;right:-.6em}
@@ -126,6 +126,63 @@
 #panel.missed #stats strong{font-size:25px}
 #panel.missed .card,#panel.missed .card *{touch-action:pan-y}
 @media(max-height:550px){#hunt{top:48px;left:6px;transform:none}#weather{display:none}#panel.missed .card{gap:3px}#panel.missed #result span,.missed .card:before{display:none}}
+/* A four-letter varsity mark over the morning light. */
+#room:after{background:linear-gradient(#24133791,#30114422 32%,transparent 52%,#34174522 75%,#260f38c7),var(--room) 50% 3%/auto 146% no-repeat}
+#shade{background:linear-gradient(transparent 69%,#24122d28 75%,#1d0c2eca 100%)}
+#home{--ink:#301743;--paper:#fffbee;--rim:#fff9e4;--sun:#ffda58;--title:min(17.8vw,10.3dvh,109px);--lift:max(68px,9.5dvh)}
+#home #logo{top:var(--lift);font-size:var(--title);color:var(--paper);letter-spacing:-.065em;transform:translateX(-51%) skewX(-10deg) rotate(-4deg);-webkit-text-stroke:.085em var(--ink);filter:drop-shadow(0 .052em 0 #381945) drop-shadow(0 5px 5px #17052340);text-shadow:0 .061em #9966bb,0 .077em #401859}
+#home #logo b{color:var(--sun);text-shadow:0 .061em #f28936,0 .077em #401859}
+#home #logo:before,#home #logo:after{border-radius:0;box-shadow:none;width:.51em;height:.26em;top:51%;left:-.55em;background:linear-gradient(#fff9dd 0 36%,transparent 36% 64%,#ffd158 64%);clip-path:polygon(0 0,100% 0,100% 100%,24% 100%)}
+#home #logo:after{left:auto;right:-.59em;transform:scale(-1);top:41%}
+#home #location{top:calc(var(--lift) + var(--title)*1.43);font-size:clamp(12px,1.63dvh,17px);text-shadow:0 2px 4px #4b285c;letter-spacing:.19em;display:flex;align-items:center;gap:11px;color:#fff9e5}
+#location:before,#location:after{content:"";width:22px;height:1px;background:#fff6d7}
+#home #wallet,#home #rankBtn{border:1px solid #fff9;display:flex;align-items:center;gap:7px;line-height:1;min-height:39px;font-size:14px;font-weight:800;box-shadow:0 2px 0 #29123066;padding:0 13px;border-radius:13px;font-variant-numeric:tabular-nums}
+#home #rankBtn{color:#391a4c;background:#ffdf7c;border-color:#fff1b6}
+#home #wallet{color:var(--paper);background:#2c193ee6}
+#home svg{height:19px;width:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#home #wallet svg{color:#66f5cc;width:23px;height:21px}
+#tok{display:flex;align-items:center;gap:6px;padding-right:10px;border-right:1px solid #fff4}
+#tok:before{content:"T";width:17px;line-height:19px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#76e9ff;color:#192047;font-size:12px;font-weight:1000}
+#home #best{right:3.5%;top:44px;text-shadow:0 1px 3px #362045}
+#home #bottom{bottom:1%;gap:clamp(12px,2.2dvh,21px)}
+#home #start{border-radius:17px;padding:0 clamp(24px,7vw,50px);height:clamp(48px,6.4dvh,60px);display:flex;align-items:center;gap:13px;font-weight:900;letter-spacing:.065em;background:#ffda58;color:#351841;text-shadow:none;border:2px solid #fff3b8;box-shadow:0 4px #dc8731,0 7px #371848,0 11px 22px #21113660;animation:none;font-size:clamp(18px,2.4dvh,23px)}
+#start svg{animation:tilt 3s ease-in-out infinite}
+@keyframes tilt{0%,75%,100%{transform:rotate(0)}80%,90%{transform:rotate(-12deg)}85%,95%{transform:rotate(10deg)}}
+#home #start:active{transform:translateY(3px);box-shadow:0 1px #de8139,0 4px #321345}
+#home .homeLinks{gap:0;align-items:center}
+#home .homeLinks button,#home #badges{border:none;background:none;border-radius:0;color:white;font-size:clamp(13px,3.6vw,16px);padding:11px clamp(8px,3vw,20px);font-weight:700;text-shadow:0 1px 4px #280e40}
+#home .homeLinks button+button:before{content:"";position:absolute;margin-left:clamp(-20px,-3vw,-8px);margin-top:3px;height:1em;width:1px;background:#fffa}
+#home #actions,#home #about{bottom:1%}
+#home .round{width:40px;height:40px;border-color:#fff5;background:#24152d70;font-size:21px;display:grid;place-items:center;box-shadow:none}
+#home #about{font:italic bold 22px Georgia,serif}
+#hud{--edge:clamp(10px,3vw,25px);--glass:#2a173ad9}
+#bar{padding:0 var(--edge);gap:6px}
+#hud #meter,#hud #gold,#hud #pause{line-height:39px;height:40px;padding:0 12px;border-radius:14px;background:var(--glass);font-size:17px;box-shadow:0 2px #311d4530}
+#hud #pause{padding:0;width:40px}
+#hud #place,#hud #weather,#hud #speed,#hud #hunt{position:absolute;left:var(--edge);transform:none;margin:0;line-height:1.35;top:47px;border:none;border-radius:8px;padding:4px 8px;font-size:12px;box-shadow:none;background:#221435b8;color:white;max-width:55vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#hud #weather{top:76px;font-size:11px;letter-spacing:.04em}
+#hud #speed{left:calc(var(--edge) + 69px);top:76px;font-size:11px;font-variant-numeric:tabular-nums}
+#hud #hunt{top:104px;padding:3px 5px;gap:1px;display:flex;max-width:none}
+#hunt span{font-size:13px;line-height:18px;min-width:17px}
+#powers{position:absolute;right:var(--edge);top:47px;max-width:43vw;display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+#powers>*{position:static;margin:0;transform:none;width:auto;max-width:100%;font-size:12px;line-height:1.35;letter-spacing:0;padding:5px 9px;border-radius:9px;text-align:right;white-space:normal;font-variant-numeric:tabular-nums}
+#powers #jackpot{font:bold italic 26px/1 system-ui;padding:4px 3px}
+#powers #bikeHud{background:#0b4c43e8;color:#b9ffeb;animation:none}
+#powers #bikeHud.blinking{background:#ffdc7a;color:#321745}
+#powers #itemNote{background:#45205be6;color:#ffe5a5}
+#powers #giftTime{transform-origin:right center}
+#race{border:0;border-radius:12px;background:#281538d9}
+#tip{border:none;border-radius:11px;font-size:13px;padding:1px 12px;background:#291438bd}
+#speech{font-size:14px;max-width:min(39vw,205px);border-radius:16px;padding:7px 10px}
+#loading{font-size:clamp(30px,9vw,58px);font-style:italic;letter-spacing:.04em;top:12%}
+#loading:after{display:block;content:"";margin:14px auto;width:78px;height:4px;background:#ffdf68;border-radius:6px;animation:loadbar 1s ease-in-out infinite alternate}
+@keyframes loadbar{from{transform:scaleX(.25)}to{transform:scaleX(1)}}
+@media(max-height:670px){#home{--lift:54px;--title:9dvh}#home #start{height:43px;font-size:16px}#home #bottom{gap:9px}#home #letters,#home #best{top:40px;font-size:11px}}
+@media(max-height:530px){#home{--lift:48px;--title:8dvh}#home #location{display:none}#home #bottom{flex-direction:row;justify-content:space-between;padding:0 60px}#home #start{height:35px;font-size:14px;padding:0 14px}#hud #hunt{top:75px}#hud #weather,#hud #speed{display:none}#hud #powers>*{padding:2px 7px;font-size:11px}#tip{bottom:39px}}
+@media(prefers-reduced-motion:reduce){#start svg,#loading:after{animation:none}}
+
+#powers #warning{background:#922f26e8;color:#fff2c8;font-weight:850;box-shadow:inset 3px 0 #ffbc56;font-variant-numeric:tabular-nums}
+#room:after{max-width:82dvh}
 </style></head><body>
 <dialog id="ranking" aria-labelledby="rankTitle">
  <header><svg viewBox="0 0 52 46" width="53" height="46" fill="#ffdb69" aria-hidden="true"><path d="M12 4h28v5h10q0 19-16 19l-5 4v5h10v5H13v-5h10v-5l-5-4Q2 28 2 9h10zm0 10H7q1 7 8 9zm28 0-3 9q7-2 8-9z"/><path fill="#a45237" d="m26 8 2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1z"/></svg><h2 id="rankTitle">全校排行榜</h2></header>
@@ -152,10 +209,10 @@
 <p class="feed">如果觉得好玩的话，可以支持一下作者哟，作者想要被投喂token呜呜呜～</p>
 <img loading="lazy" decoding="async" src="./assets/support-b5ac102ed917.jpg" alt="微信支付收款码" width="1259" height="1714"></dialog>
 <div id="ui" hidden>
-<div id="count" hidden></div><div id="home"><button class="small" id="wallet" aria-label="青桔单车兑换和玩家记录"></button><button id="rankBtn">全校榜</button><div id="letters" hidden></div><div id="best"></div><div id="logo">南大<b>酷跑</b></div><div id="location">南京大学 · 仙林校区</div>
-<div id="bottom"><button id="start">轻触屏幕，查看手机</button><div id="help"></div><div class="homeLinks"><button id="walk" class="small">校园漫游</button><button class="small" id="badges">成就</button><button class="small" id="author">作者说明</button></div></div>
+<div id="count" hidden></div><div id="home"><button class="small" id="wallet" aria-label="青桔单车兑换和玩家记录"><span id="tok"></span><svg viewBox="0 0 26 22" aria-hidden="true"><circle cx="6" cy="15" r="4.5"/><circle cx="20" cy="15" r="4.5"/><path d="M6 15l4-9 4 9 4-8H9m5 8H6M8 4h4m8 11L17 3h4"/></svg><span id="stockCount"></span></button><button id="rankBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Zm0 2H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v6m-5 1h10"/></svg>全校榜</button><div id="letters" hidden></div><div id="best"></div><div id="logo">南大<b>酷跑</b></div><div id="location">南京大学 · 仙林校区</div>
+<div id="bottom"><button id="start"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2M2 8v6m20-6v6"/></svg>点开手机</button><div id="help"></div><div class="homeLinks"><button id="walk" class="small">校园漫游</button><button class="small" id="badges">成就</button><button class="small" id="author">作者说明</button></div></div>
 <button id="about" class="round" aria-label="南大酷跑">i</button><div id="actions"><button id="sound" class="round" aria-label="音效开关">♪</button></div></div>
-<div id="hud" hidden><div id="bar"><div id="meter"></div><div id="gold"></div><button class="round" id="pause" aria-label="暂停">Ⅱ</button></div><div id="place"></div><div id="speed"></div><div id="weather"></div><div id="crab" hidden></div><div id="bikeHud" hidden></div><div id="hunt" hidden></div><div id="giftTime" hidden></div><div id="jackpot" hidden>+520</div><div id="race" hidden><span id="estimate" hidden></span><span id="raceStar" hidden>✦</span><span id="raceText" hidden></span></div><div id="tip" hidden></div></div>
+<div id="hud" hidden><div id="bar"><div id="meter"></div><div id="gold"></div><button class="round" id="pause" aria-label="暂停">Ⅱ</button></div><div id="place"></div><div id="speed"></div><div id="weather"></div><div id="hunt" hidden></div><div id="powers"><div id="warning" hidden></div><div id="giftTime" hidden></div><div id="crab" hidden></div><div id="bikeHud" hidden></div><div id="itemNote" hidden></div><div id="jackpot" hidden>+520</div></div><div id="race" hidden><span id="estimate" hidden></span><span id="raceStar" hidden>✦</span><span id="raceText" hidden></span></div><div id="tip" hidden></div></div>
 <div id="tour" hidden><button id="look" class="small">切换视角</button><button id="next" class="small">下一处地标</button></div>
 <div id="panel" hidden><div class="card"><h2 id="result"></h2><div id="stats"></div><div id="letter" hidden><b>退学通知书</b><span>两千米，零 Token。<br>没有token的学生应该立即退学</span><i>＋1</i></div><div id="recap" hidden><div><span id="recordBest"></span><span id="passed"></span></div><div id="gap"></div><div id="mood"></div></div><button id="rankStatus" hidden></button><canvas id="mini" width="780" height="500" aria-label="仙林校区路线图"></canvas><button id="again" class="primary"></button><button id="back" class="small">返回首页</button></div></div></div>
 <dialog id="shop"><button class="small" id="shopClose">关闭</button><h2>青桔单车</h2><div id="balance"></div><div id="stock"></div><p>滴滴青桔，你值得拥有！</p><button id="buy">兑换</button><div id="ledger"></div><div id="history"></div><div id="saveHint"></div></dialog><dialog id="info" aria-labelledby="hintTitle"><button class="small" id="close">知道啦</button>
@@ -165,7 +222,7 @@
 <p>攒够 500 Token，换辆青桔，双击开骑。<br>捡到大闸蟹？接下来 10 秒，横着走！</p>
 <details><summary>鸣谢与出处</summary>
 <p>校园模型 · 3D Warehouse 的 idealist<br><a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/79272cdfd91c8d6befe34d37e82614f5">杜厦图书馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/8103e752976799a16617deafa669fb19">方肇周体育馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/37329114fc3e77604ac52fda7f0a54e9">学生宿舍 1 幢</a></p><p>道路与建筑轮廓 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者 · ODbL</a>　<a href="#" id="odata" download="xianlin-osm.json">下载所用地理数据</a></p><p>参考 <a href="https://nh.nju.edu.cn/xysh/xyfg/xlxq.htm" target="_blank" rel="noopener">南大校园风光</a> · <a href="https://jjc.nju.edu.cn/60485/list.htm" target="_blank" rel="noopener">校区导览图</a> · <a href="https://www.nju.edu.cn/info/1055/439161.htm" target="_blank" rel="noopener">校园巴士</a></p><p>地形 · <a target="_blank" rel="noopener" href="https://open-meteo.com/en/docs/elevation-api">Open-Meteo / Copernicus DEM</a></p></details></dialog>
-<script type="module" src="./assets/main-O6NWF3EN.js"></script></body></html>
+<script type="module" src="./assets/main-B3W33EG5.js"></script></body></html>
 
 <!--
 The MIT License
