@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-XIP2KLY7.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-JXH7R5LM.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-2NWN6TKR.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-XIP2KLY7.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-JXH7R5LM.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-AHPHGM4M.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none}body{margin:0;background:#82c9fa;color:#fff;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;font-weight:700}canvas{position:absolute;inset:0;width:100%;height:100%}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}button:active{transform:translateY(3px)}[hidden]{display:none!important}
 #ui{position:fixed;inset:max(12px,env(safe-area-inset-top)) 0 max(10px,env(safe-area-inset-bottom));pointer-events:none;text-align:center}button,dialog,a{pointer-events:auto}#home{position:absolute;inset:0}
 #logo{position:absolute;left:50%;top:5%;transform:translateX(-50%) rotate(-5deg) skewX(-10deg);font-size:min(17.6vw,11.5vh,104px);font-weight:1000;line-height:1.16;white-space:nowrap;letter-spacing:-.04em;-webkit-text-stroke:.055em #34104b;paint-order:stroke fill;text-shadow:0 .07em #6b3384,0 .12em #30123f,0 .13em .1em #321b4f70;filter:drop-shadow(0 0 2px white)}#logo b{color:#ffe46a;font-weight:inherit}#logo:before,#logo:after{content:"";position:absolute;top:37%;height:.076em;width:.52em;background:white;box-shadow:-.17em .158em #ffd253;left:-.58em;border-radius:50%}#logo:after{left:auto;right:-.6em}
@@ -79,6 +79,8 @@
 #credits{border:0;border-radius:26px;color:#341d43;background:#fffcff;width:min(90vw,365px);max-height:90dvh;padding:22px;text-align:center;overflow:auto}
 #credits,#credits *{touch-action:pan-y}#credits::backdrop{background:#21132fb8}
 #credits h2{font-size:23px}#credits p{margin:9px 0 14px}#credits a{display:inline-block;color:#fff;background:#552770;border-radius:25px;padding:9px 18px;text-decoration:none;font-size:15px}
+#credits .wechat{font-size:15px;color:#61387b;line-height:1.6}
+#credits .wechat b{display:inline-block;user-select:all;-webkit-user-select:all;-webkit-touch-callout:default}
 #credits .feed{border-top:1px solid #e6dceb;margin-top:18px;padding-top:14px;font-size:15px;font-weight:500;line-height:1.55;text-align:left}
 #credits img{width:min(100%,29dvh,238px);height:auto;border-radius:14px;display:block;margin:auto;user-select:auto;-webkit-touch-callout:default}
 #dismiss{position:absolute;right:9px;top:9px;font-size:25px;width:40px;height:40px}
@@ -321,7 +323,9 @@
 <dialog id="achievements" aria-labelledby="badgesTitle"><header><h2 id="badgesTitle">成就</h2><span id="collection"></span><button id="badgesClose" aria-label="关闭成就">×</button></header><ol id="medals"></ol></dialog><div id="room"></div><canvas id="world"></canvas><div id="shade"></div><div id="notice"><span>7:59</span><div><b>糟了！还有 1 分钟！</b><small>08:00　高等数学 · 仙Ⅰ–101</small></div></div><div id="loading">南大酷跑</div>
 <div id="speech" hidden></div>
 <dialog id="credits" aria-labelledby="by"><button id="dismiss" aria-label="关闭作者说明">×</button>
-<h2 id="by">作者说明</h2><p>我很神秘。</p><a href="https://github.com/redyellowgreenred/njurun" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+<h2 id="by">作者说明</h2><p>我很神秘。</p>
+<p class="wechat">微信号 <b>iamlovelyredpigbaby</b></p>
+<a href="https://github.com/redyellowgreenred/njurun" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
 <p class="feed">如果觉得好玩的话，可以支持一下作者哟，作者想要被投喂token呜呜呜～</p>
 <img loading="lazy" decoding="async" src="./assets/support-b5ac102ed917.jpg" alt="微信支付收款码" width="1259" height="1714"></dialog>
 <div id="ui" hidden>
@@ -339,7 +343,7 @@
 <p>攒够 500 Token，换辆青桔，双击开骑。<br>捡到大闸蟹？接下来 10 秒，横着走！</p>
 <details><summary>鸣谢与出处</summary>
 <p>校园模型 · 3D Warehouse 的 idealist<br><a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/79272cdfd91c8d6befe34d37e82614f5">杜厦图书馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/8103e752976799a16617deafa669fb19">方肇周体育馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/37329114fc3e77604ac52fda7f0a54e9">学生宿舍 1 幢</a></p><p>道路与建筑轮廓 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者 · ODbL</a>　<a href="#" id="odata" download="xianlin-osm.json">下载所用地理数据</a></p><p>参考 <a href="https://nh.nju.edu.cn/xysh/xyfg/xlxq.htm" target="_blank" rel="noopener">南大校园风光</a> · <a href="https://jjc.nju.edu.cn/60485/list.htm" target="_blank" rel="noopener">校区导览图</a> · <a href="https://www.nju.edu.cn/info/1055/439161.htm" target="_blank" rel="noopener">校园巴士</a></p><p>地形 · <a target="_blank" rel="noopener" href="https://open-meteo.com/en/docs/elevation-api">Open-Meteo / Copernicus DEM</a></p></details></dialog>
-<script type="module">import {ranking} from "./assets/rank-XIP2KLY7.js";ranking.init()</script><script type="module" src="./assets/main-2NWN6TKR.js"></script></body></html>
+<script type="module">import {ranking} from "./assets/rank-XIP2KLY7.js";ranking.init()</script><script type="module" src="./assets/main-AHPHGM4M.js"></script></body></html>
 
 <!--
 The MIT License
