@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-ZTUNLAQS.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-EFTBHFKS.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-STOP3AWG.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-LI54EH3Y.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-LCPH653X.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-HPQFHCYY.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none}body{margin:0;background:#82c9fa;color:#fff;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;font-weight:700}canvas{position:absolute;inset:0;width:100%;height:100%}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}button:active{transform:translateY(3px)}[hidden]{display:none!important}
 #ui{position:fixed;inset:max(12px,env(safe-area-inset-top)) 0 max(10px,env(safe-area-inset-bottom));pointer-events:none;text-align:center}button,dialog,a{pointer-events:auto}#home{position:absolute;inset:0}
 #logo{position:absolute;left:50%;top:5%;transform:translateX(-50%) rotate(-5deg) skewX(-10deg);font-size:min(17.6vw,11.5vh,104px);font-weight:1000;line-height:1.16;white-space:nowrap;letter-spacing:-.04em;-webkit-text-stroke:.055em #34104b;paint-order:stroke fill;text-shadow:0 .07em #6b3384,0 .12em #30123f,0 .13em .1em #321b4f70;filter:drop-shadow(0 0 2px white)}#logo b{color:#ffe46a;font-weight:inherit}#logo:before,#logo:after{content:"";position:absolute;top:37%;height:.076em;width:.52em;background:white;box-shadow:-.17em .158em #ffd253;left:-.58em;border-radius:50%}#logo:after{left:auto;right:-.6em}
@@ -106,25 +106,25 @@
 .personal{display:flex;align-items:center;gap:8px;background:#ffdd7d;padding:15px 12px;border:2px solid #fff2cd;border-radius:17px;margin:-12px 0 12px;box-shadow:0 3px #e4a747}
 .personal b{flex:1;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .personal strong{font-size:17px}
-#scores{max-height:calc(83dvh - 246px);min-height:48px;overflow:auto;overscroll-behavior:contain;list-style:none;margin:0;padding:0}
-#scores li,.caps{display:grid;grid-template-columns:47px 1fr 83px;align-items:center;text-align:left;gap:7px;padding:10px 7px;font-size:15px;border-radius:13px}
-#scores li:nth-child(odd){background:#f3eefa}
-#scores li span:nth-child(2){overflow-wrap:anywhere}
-#scores span:first-child,.caps span:first-child{text-align:center}
-#scores span:last-child,.caps span:last-child{text-align:right}
+:is(#scores,#dayRows){max-height:calc(83dvh - 246px);min-height:48px;overflow:auto;overscroll-behavior:contain;list-style:none;margin:0;padding:0}
+:is(#scores,#dayRows) li,.caps{display:grid;grid-template-columns:47px 1fr 83px;align-items:center;text-align:left;gap:7px;padding:10px 7px;font-size:15px;border-radius:13px}
+:is(#scores,#dayRows) li:nth-child(odd){background:#f3eefa}
+:is(#scores,#dayRows) li span:nth-child(2){overflow-wrap:anywhere}
+:is(#scores,#dayRows) span:first-child,.caps span:first-child{text-align:center}
+:is(#scores,#dayRows) span:last-child,.caps span:last-child{text-align:right}
 .caps{font-size:13px;color:#836893}.medal span:first-child{background:#ffd15c;color:#543609;border-radius:10px;width:30px;line-height:29px;justify-self:center}
 .m2 span:first-child{background:#d8dfe9}.m3 span:first-child{background:#fac39d}
-#scores .mine{box-shadow:inset 0 0 0 2px #8747ae;color:#723599}
+:is(#scores,#dayRows) .mine{box-shadow:inset 0 0 0 2px #8747ae;color:#723599}
 #rankStatus{font-size:15px;color:#63317a;background:#eadcf4;border-radius:25px;padding:8px 13px}
 @media(max-height:630px){#best{display:none}#home #logo{top:42px}#home #location{top:calc(42px + 14.5vh)}}
 
 #checking,#missing{padding:24px}#skipCheck,#stayLocal,#newPlayer{display:block;margin:14px auto 0;color:#644375;font-size:15px}#oldPlayer{font-size:18px;font-weight:800}
-#editName{background:#592578;color:#fff;border-radius:16px;padding:6px 10px;font-size:13px;white-space:nowrap}.personal{font-variant-numeric:tabular-nums}.personal b,#scores li span:nth-child(2){unicode-bidi:isolate}
-#scores li,.caps{grid-template-columns:38px minmax(0,1fr) minmax(63px,auto) 34px;padding:4px 5px;gap:4px}
-#scores li{min-height:46px}.caps{padding-block:7px;grid-template-columns:38px minmax(0,1fr) 76px 34px}
-#scores li span:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
-#scores .reportBtn{color:#85669a;width:34px;height:38px;display:grid;place-items:center;border-radius:12px;padding:0}
-#scores .reportBtn:is(:hover,:focus-visible){background:#e9def8;color:#573283}
+#editName{background:#592578;color:#fff;border-radius:16px;padding:6px 10px;font-size:13px;white-space:nowrap}.personal{font-variant-numeric:tabular-nums}.personal b,:is(#scores,#dayRows) li span:nth-child(2){unicode-bidi:isolate}
+:is(#scores,#dayRows) li,.caps{grid-template-columns:38px minmax(0,1fr) minmax(63px,auto) 34px;padding:4px 5px;gap:4px}
+:is(#scores,#dayRows) li{min-height:46px}.caps{padding-block:7px;grid-template-columns:38px minmax(0,1fr) 76px 34px}
+:is(#scores,#dayRows) li span:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
+:is(#scores,#dayRows) .reportBtn{color:#85669a;width:34px;height:38px;display:grid;place-items:center;border-radius:12px;padding:0}
+:is(#scores,#dayRows) .reportBtn:is(:hover,:focus-visible){background:#e9def8;color:#573283}
 #complaint{width:min(90vw,365px);padding:22px;border:0;border-radius:25px;color:#442556;background:#fffcf6;box-shadow:0 6px #59386f;max-height:90dvh}
 #complaint::backdrop{background:#24153299;backdrop-filter:blur(3px)}
 #complaint *{touch-action:pan-y}#caseTitle{font-size:21px}#caseWho{overflow-wrap:anywhere;margin:9px 0;color:#705682;font-weight:600}
@@ -135,14 +135,14 @@
 #caseStatus{font-size:14px;color:#694880;line-height:1.55}
 #caseLink{color:#705781;font-size:13px;padding:8px}
 #rankTabs,#binding{display:flex;align-items:center;gap:5px;border-radius:19px;margin:0 auto 12px;background:#eee6f6;padding:4px}
-#rankTabs{width:78%;position:relative;margin-top:-13px}
+#rankTabs{width:100%;position:relative;margin-top:-13px}
 #rankTabs button,#binding button{background:none;flex:1;white-space:nowrap;border-radius:16px;color:#69487d;font-size:15px;padding:8px}
 #rankTabs button[aria-pressed=true]{color:#422052;background:#fff;box-shadow:0 2px 4px #431c5a23}
 #individualPane .personal{margin-top:0}
 #binding select{min-width:0;flex:1;border:0;background:transparent;font:inherit;color:#472359;padding:6px}
 #binding button{flex:none;background:#622f83;color:white;padding-inline:15px}
 #binding button:disabled{opacity:.55}
-#schoolRows,#scores{max-height:max(96px,82dvh - 290px)}
+#schoolRows,:is(#scores,#dayRows){max-height:max(96px,82dvh - 290px)}
 #schoolRows{list-style:none;overflow:auto;margin:0;padding:0;overscroll-behavior:contain}
 .schoolRow{display:grid;grid-template-columns:34px 1fr 38px 86px;gap:3px;align-items:center;padding:8px 4px;color:#796286;font-size:13px;text-align:right}
 .schoolRow span:first-child{text-align:center}.schoolRow span:nth-child(2){text-align:left}
@@ -156,8 +156,14 @@
 .bestDevice.phone{width:10px;height:15px;border:1.6px solid;border-radius:3px}
 .bestDevice.phone::after{content:'';position:absolute;bottom:1px;left:50%;width:4px;transform:translateX(-50%);border-bottom:1px solid}
 .bestDevice.windows{width:12px;height:12px;background:linear-gradient(currentColor 0 0) 0 0/5.5px 5.5px space}
-#scores li>span:nth-child(2):has(.bestDevice){display:flex;align-items:center}
+:is(#scores,#dayRows) li>span:nth-child(2):has(.bestDevice){display:flex;align-items:center}
 .bestDevice{flex:none}
+
+.dayTitle{display:flex;align-items:center;justify-content:space-between;color:#502865;background:#ffdf87;padding:13px 14px;border-radius:16px;margin-bottom:8px}
+.dayTitle span{font-size:13px}
+#dayNote:not(:empty){padding:24px 6px;color:#704e83;font-size:15px}
+#dayRows{max-height:max(96px,82dvh - 225px)}
+@media(max-width:355px){#rankTabs button{padding:8px 4px;font-size:14px}}
 #home .homeLinks{gap:6px}
 #home .homeLinks button{padding:8px clamp(8px,2.3vw,16px);font-size:14px}
 #home #badges{color:#ffedab;border-color:#ffe197;background:#4e225ae8}
@@ -296,7 +302,11 @@
  <section id="disconnected" hidden><p>暂时连不上全校榜</p><button class="primary" id="retryLink">重新连接</button><button id="localPlay">先离线试玩</button></section>
  <section id="leaders" hidden>
  <button aria-label="关闭排行榜" id="closeBoard">×</button>
- <nav id="rankTabs"><button id="individualTab" aria-pressed="true">个人榜</button><button id="schoolTab" aria-pressed="false">学院榜</button></nav>
+ <nav id="rankTabs"><button id="individualTab" aria-pressed="true">个人榜</button><button id="dayTab" aria-pressed="false">手机日榜</button><button id="schoolTab" aria-pressed="false">学院榜</button></nav>
+ <div id="dayPane" hidden>
+  <div class="dayTitle"><b>今日 TOP 50</b><span id="dayStamp"></span></div>
+  <div id="dayNote" role="status"></div><ol id="dayRows"></ol>
+ </div>
  <div id="schoolPane" hidden>
   <div id="binding"><select id="schoolChoice" aria-label="我的学院"></select><button id="schoolSave">绑定</button></div>
   <div class="schoolRow"><span>排名</span><span>学院</span><span>人数</span><span>人均最高分</span></div>
@@ -343,7 +353,7 @@
 <p>攒够 500 Token，换辆青桔，双击开骑。<br>捡到大闸蟹？接下来 10 秒，横着走！</p>
 <details><summary>鸣谢与出处</summary>
 <p>校园模型 · 3D Warehouse 的 idealist<br><a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/79272cdfd91c8d6befe34d37e82614f5">杜厦图书馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/8103e752976799a16617deafa669fb19">方肇周体育馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/37329114fc3e77604ac52fda7f0a54e9">学生宿舍 1 幢</a></p><p>道路与建筑轮廓 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者 · ODbL</a>　<a href="#" id="odata" download="xianlin-osm.json">下载所用地理数据</a></p><p>参考 <a href="https://nh.nju.edu.cn/xysh/xyfg/xlxq.htm" target="_blank" rel="noopener">南大校园风光</a> · <a href="https://jjc.nju.edu.cn/60485/list.htm" target="_blank" rel="noopener">校区导览图</a> · <a href="https://www.nju.edu.cn/info/1055/439161.htm" target="_blank" rel="noopener">校园巴士</a></p><p>地形 · <a target="_blank" rel="noopener" href="https://open-meteo.com/en/docs/elevation-api">Open-Meteo / Copernicus DEM</a></p></details></dialog>
-<script type="module">import {ranking} from "./assets/rank-ZTUNLAQS.js";ranking.init()</script><script type="module" src="./assets/main-STOP3AWG.js"></script></body></html>
+<script type="module">import {ranking} from "./assets/rank-LI54EH3Y.js";ranking.init()</script><script type="module" src="./assets/main-HPQFHCYY.js"></script></body></html>
 
 <!--
 The MIT License
