@@ -313,10 +313,12 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 #shareDialog{padding:16px 20px;max-height:95dvh}
 #shareDialog h2{font-size:21px;margin-bottom:8px}
 #poster:not([hidden]){display:block;margin:0 auto 12px;max-width:100%;max-height:42dvh;border-radius:15px;box-shadow:0 3px 12px #40225426;user-select:auto;-webkit-user-select:auto;touch-action:pan-y;-webkit-touch-callout:default}
+#saveHintTouch{display:none}
+@media(any-pointer:coarse){#poster[src]:not([hidden]){margin-bottom:6px}#poster[src]:not([hidden])+#saveHintTouch{display:block;text-align:center;font-size:14px;line-height:20px;margin-bottom:8px;color:#674a84}}
 #shareDialog #shareText{padding:8px 10px;font-size:16px}
 #shareButtons{display:flex;align-items:center;justify-content:space-around;gap:8px}
 #shareButtons a{font-size:15px;font-weight:800;text-decoration:none;color:#653690;text-align:center}
-#shareButtons a.primary{width:45%;font-size:16px;padding:10px 0}
+#shareButtons a.primary{width:45%;min-width:0;font-size:16px;padding:10px 0}
 #shareButtons button{font-size:14px;white-space:nowrap}
 @media(max-height:640px){#poster{max-height:33dvh}}
 .snowDialog .primary{width:100%;padding:13px 5px;border-radius:28px;background:#ffda63;color:#472560;box-shadow:0 3px #cd8736;font-size:17px;margin:6px 0}
@@ -387,7 +389,7 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 <div id="panel" hidden><div class="card"><h2 id="result"></h2><div id="stats"></div><div id="letter" hidden><b>退学通知书</b><span>两千米，零 Token。<br>没有token的学生应该立即退学</span><i>＋1</i></div><div id="recap" hidden><div id="recordBest"></div><div class="runNumbers"><div><b id="runMeters"></b>距离（米）</div><div><b id="runTokens"></b>Token</div><div id="passed"></div></div><div id="gap"></div><div id="mood"></div></div><button id="rankStatus" hidden></button><canvas id="mini" width="780" height="500" aria-label="仙林校区路线图"></canvas><button id="again" class="primary"></button><button id="back" class="small">返回首页</button></div></div></div>
 <dialog id="shareDialog" class="snowDialog" aria-labelledby="shareTitle">
 <button class="cross" id="shareClose" autofocus aria-label="关闭">×</button><h2 id="shareTitle">分享游戏</h2>
-<img id="poster" alt="南大酷跑邀请卡，含游戏二维码"><textarea rows="2" id="shareText" aria-label="邀请文案" placeholder="写一句想说的话…"></textarea>
+<img id="poster" alt="南大酷跑邀请卡，含游戏二维码" aria-describedby="saveHintTouch"><span id="saveHintTouch">长按图片保存</span><textarea rows="2" id="shareText" aria-label="邀请文案" placeholder="写一句想说的话…"></textarea>
 <div class="shareMeta"><span>扫码即可玩</span><button id="shareReset">恢复默认</button></div>
 
 <button id="sendShare" class="primary" hidden>分享图片</button><div id="shareButtons"><a id="saveShare" download="南大酷跑.png">保存图片</a><button id="copyShare">复制文案和链接</button></div>
