@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-WVT6G6KY.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-AHNA3OJU.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-SFE4EGB4.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-G74R7KOG.js"><link rel="modulepreload" href="./assets/cloud-client-2AKVDW3D.js"><link rel="modulepreload" href="./assets/chunk-H4CI5RLU.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-R3PCEYLT.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none}body{margin:0;background:#82c9fa;color:#fff;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;font-weight:700}canvas{position:absolute;inset:0;width:100%;height:100%}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}button:active{transform:translateY(3px)}[hidden]{display:none!important}
 #ui{position:fixed;inset:max(12px,env(safe-area-inset-top)) 0 max(10px,env(safe-area-inset-bottom));pointer-events:none;text-align:center}button,dialog,a{pointer-events:auto}#home{position:absolute;inset:0}
 #logo{position:absolute;left:50%;top:5%;transform:translateX(-50%) rotate(-5deg) skewX(-10deg);font-size:min(17.6vw,11.5vh,104px);font-weight:1000;line-height:1.16;white-space:nowrap;letter-spacing:-.04em;-webkit-text-stroke:.055em #34104b;paint-order:stroke fill;text-shadow:0 .07em #6b3384,0 .12em #30123f,0 .13em .1em #321b4f70;filter:drop-shadow(0 0 2px white)}#logo b{color:#ffe46a;font-weight:inherit}#logo:before,#logo:after{content:"";position:absolute;top:37%;height:.076em;width:.52em;background:white;box-shadow:-.17em .158em #ffd253;left:-.58em;border-radius:50%}#logo:after{left:auto;right:-.6em}
@@ -330,8 +330,11 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 #posterLarge{display:block;margin:auto;max-width:100%;max-height:calc(100dvh - 130px);user-select:auto;-webkit-user-select:auto;-webkit-touch-callout:default;touch-action:auto}
 #posterViewer p{font:15px/1.5 system-ui;margin:12px 0}
 #backToEdit{background:#503668;padding:10px 24px;border-radius:24px;color:white;font-size:15px}
-#footEntry{position:absolute;left:3%;bottom:calc(51% + 12px);background:#ffdc70;color:#482463;border:2px solid #fff7d0;border-radius:18px;padding:8px 10px;font-size:14px;box-shadow:0 4px #995b33}
-#footEntry small{display:block;font-size:12px;margin-top:2px}#footEntry b{display:block;font-size:25px}
+#footEntry,#breezeEntry{position:absolute;left:3%;width:83px;display:grid;justify-items:center;gap:3px;color:#482463;border:2px solid #fff7d0;border-radius:18px;padding:8px 2px;font-size:14px;line-height:1.25}
+#footEntry{bottom:calc(51% + 12px);background:#ffdc70;box-shadow:0 4px #995b33}
+#breezeEntry{top:49%;background:#adf1ff;border-color:#efffff;box-shadow:0 4px #4764a5;color:#31295f}
+#footEntry b,#breezeEntry b{font-size:24px;line-height:1.1}
+#breezeEntry small{font-size:11px;color:#34557d}
 #footDialog{padding:0 16px 14px;overflow:hidden}
 #footDialog header{margin:0 -16px;background:linear-gradient(125deg,#452263,#8450ad);padding:16px 20px;color:white}
 #footDialog header strong{color:#ffde81;font-size:14px;letter-spacing:.15em}
@@ -347,8 +350,42 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 #footList li.mine{color:#6b2791;background:#ffe8ac}
 .footMedal{display:inline-block;vertical-align:middle;margin:0 2px;font-size:15px;line-height:1.2}
 @media(max-height:550px){#footDialog{overflow:auto}#footDialog header{padding:9px 17px}#footDialog h2{font-size:20px}#footDialog br{display:none}#footList{max-height:25dvh}}
-@media(min-width:1080px) and (min-height:580px){#footEntry{left:auto;right:calc(3% + 68px)}}
-@media(max-height:550px){#footEntry{padding:4px 8px}#footEntry b{display:none}}
+@media(min-width:1080px) and (min-height:580px){#footEntry,#breezeEntry{left:auto;right:calc(3% + 68px)}}
+@media(max-height:550px){#footEntry,#breezeEntry{padding:8px 3px}#footEntry b,#breezeEntry b,#breezeEntry small{display:none}}
+#footDialog{padding-top:0;max-height:92dvh;overflow:auto;overscroll-behavior:contain}
+#breezeDialog{padding:0 16px 14px;overflow:auto;overscroll-behavior:contain}
+#breezeDialog h2{color:white}
+#breezeDialog .cross,#footDialog .cross{z-index:1}
+#breezePane .wind{margin:0 -16px;color:white}
+#breezePane .wind strong{color:#ffde81;font-size:14px}
+#breezePane .wind p{margin:0;font-size:14px}
+#bPool:empty{display:none}
+#bPool{color:#512b70}
+#breezePane .bBody .bPoolTitle{display:flex;justify-content:space-between;align-items:center;padding:4px 0}
+#breezePane .bBody .bPoolTitle button{padding:4px 8px}
+#breezePane .wind{position:relative;background:linear-gradient(117deg,#48216a,#8146a8 70%,#8d71c5);padding:17px}
+.wind svg{width:clamp(62px,19vw,82px);position:absolute;right:54px;top:9px;transform:rotate(-7deg)}
+#breezePane h2{font-size:32px;letter-spacing:3px;margin:5px 0 10px}
+#breezePane .bBody{font-size:14px;line-height:1.5;text-align:left;overflow:auto;max-height:min(54dvh,505px);padding:3px 1px 9px}
+#breezePane .bBody *{touch-action:pan-y;overflow-wrap:anywhere}
+#breezePane .bBody p{font-size:14px;margin:9px 0}
+.bTime{display:flex;align-items:center;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:17px;color:#602785}
+#bRefresh{font-size:14px;padding:9px}
+.bLetter b{color:#682784}#bPrize{border-top:1px dashed #cebbda;padding-top:9px;color:#5f4270}#bMe,#bClaim{background:#fff0c8;border-radius:13px;padding:10px;color:#58371c;font-weight:bold}
+#bClaim{margin:4px 0 10px;text-align:center}
+#bClaim strong{letter-spacing:1px;font-size:17px;color:#552071}
+#bWinner:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:18px}
+#bWinner div{text-align:center;padding:9px 4px;background:#fff6df;border-radius:14px;color:#643179}
+#bWinner span,#bWinner small{display:block;font-weight:600;font-size:12px;color:#795675}
+#bWinner b{display:block;overflow-wrap:anywhere;font-size:17px;line-height:1.25;margin:4px auto;color:#46205e}
+#breezePane summary{cursor:pointer;color:#64288c;font-weight:bold;padding:6px 0}
+#bNames div{padding:7px 0;border-bottom:1px solid #eadfee}
+#bNames span{display:block;color:#735c7e;font-size:13px}
+.bTickets{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0;max-height:160px;overflow:auto}
+.bTickets span{background:#f2e9f9;border-radius:12px;padding:3px 9px}
+#bProof code{display:block;white-space:pre-wrap;font-size:13px;word-break:break-all}
+#bGo{margin-bottom:4px}
+@media(max-height:540px){#breezePane .bBody{max-height:none}#footDialog,#breezeDialog{touch-action:pan-y}}
 </style></head><body>
 <dialog id="ranking" aria-labelledby="rankTitle">
  <header><svg viewBox="0 0 52 46" width="53" height="46" fill="#ffdb69" aria-hidden="true"><path d="M12 4h28v5h10q0 19-16 19l-5 4v5h10v5H13v-5h10v-5l-5-4Q2 28 2 9h10zm0 10H7q1 7 8 9zm28 0-3 9q7-2 8-9z"/><path fill="#a45237" d="m26 8 2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1z"/></svg><h2 id="rankTitle">全校排行榜</h2></header>
@@ -406,18 +443,22 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 <div id="ui" hidden>
 <div id="count" hidden></div><div id="home"><button class="small" id="wallet" aria-label="Token 商店和玩家记录"><span id="tok"></span><svg viewBox="0 0 26 22" aria-hidden="true"><circle cx="6" cy="15" r="4.5"/><circle cx="20" cy="15" r="4.5"/><path d="M6 15l4-9 4 9 4-8H9m5 8H6M8 4h4m8 11L17 3h4"/></svg><span id="stockCount"></span></button><button id="rankBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Zm0 2H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v6m-5 1h10"/></svg>全校榜</button><div id="letters" hidden></div><div id="best"></div><div id="logo">南大<b>酷跑</b></div><div id="location">南京大学 · 仙林校区</div>
 <div id="bottom"><button id="start"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2M2 8v6m20-6v6"/></svg>点开手机</button><div id="help"></div><nav id="techLinks"><button id="policy"><b>&gt;_</b> 反作弊声明</button><button id="hackHall">脚本名人堂 <b>↗</b></button></nav><div class="homeLinks"><button id="walk" class="small">校园漫游</button><button class="small" id="badges">成就</button><button class="small" id="author">作者说明</button></div></div>
-<button id="footEntry"><b>👟</b>活动<small>仅限手机</small></button><button id="shareGame" aria-label="分享游戏"><svg viewBox="0 0 24 24" width="25" height="25" stroke="#fff6b6" stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 15V3M7 8l5-5 5 5M5 12v7q0 2 2 2h10q2 0 2-2v-7"/></svg>分享</button><button id="outfit"><svg viewBox="0 0 32 32" fill="#90e2cf" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M10 4 2 9l3 8 4-2v13h14V15l4 2 3-8-8-5a6 6 0 0 1-12 0Z"/></svg>角色</button><button id="about" class="round" aria-label="南大酷跑">i</button><div id="actions"><button id="sound" class="round" aria-label="音效开关">♪</button></div></div>
+<button id="footEntry"><b aria-hidden="true">👟</b>仙林挑战赛</button>
+<button id="breezeEntry"><b aria-hidden="true">🐳</b>哦，鲸鲸！<small>限时抽奖</small></button><button id="shareGame" aria-label="分享游戏"><svg viewBox="0 0 24 24" width="25" height="25" stroke="#fff6b6" stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 15V3M7 8l5-5 5 5M5 12v7q0 2 2 2h10q2 0 2-2v-7"/></svg>分享</button><button id="outfit"><svg viewBox="0 0 32 32" fill="#90e2cf" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M10 4 2 9l3 8 4-2v13h14V15l4 2 3-8-8-5a6 6 0 0 1-12 0Z"/></svg>角色</button><button id="about" class="round" aria-label="南大酷跑">i</button><div id="actions"><button id="sound" class="round" aria-label="音效开关">♪</button></div></div>
 <section id="fitting" hidden aria-labelledby="fittingTitle"><h2 id="fittingTitle">选择主角</h2><div id="catHint" hidden>在路上碰到我，就陪你跑 10 秒喵～</div><button id="cancelLook" aria-label="取消">×</button><button id="winterTry">试穿冬装</button><button id="spin">↻ 转个身</button><nav><button id="classicLook">小词</button><button id="ponyLook">小元</button><button id="frogLook">奶蛙</button><button id="catLook">喵喵喵</button><button id="choose">就选你！</button></nav></section>
 <div id="hud" hidden><div id="bar"><div id="meter"></div><div id="gold"></div><button class="round" id="pause" aria-label="暂停">Ⅱ</button></div><div id="place"></div><div id="speed"></div><div id="weather"></div><div id="hunt" hidden></div><div id="powers"><div id="warning" hidden></div><div id="giftTime" hidden></div><div id="crab" hidden></div><div id="bikeHud" hidden></div><div id="itemNote" hidden></div><div id="jackpot" hidden>+520</div></div><div id="race" hidden><span id="estimate" hidden></span><span id="raceStar" hidden>✦</span><span id="raceText" hidden></span></div><div id="tip" hidden></div></div>
 <div id="tour" hidden><button id="look" class="small">切换视角</button><button id="next" class="small">下一处地标</button></div>
 <div id="panel" hidden><div class="card"><h2 id="result"></h2><div id="stats"></div><div id="letter" hidden><b>退学通知书</b><span>两千米，零 Token。<br>没有token的学生应该立即退学</span><i>＋1</i></div><div id="recap" hidden><div id="recordBest"></div><div class="runNumbers"><div><b id="runMeters"></b>距离（米）</div><div><b id="runTokens"></b>Token</div><div id="passed"></div></div><div id="gap"></div><div id="mood"></div></div><button id="rankStatus" hidden></button><canvas id="mini" width="780" height="500" aria-label="仙林校区路线图"></canvas><button id="again" class="primary"></button><button id="back" class="small">返回首页</button></div></div></div>
-<dialog class="snowDialog" id="footDialog" aria-labelledby="footTitle">
+<dialog class="snowDialog" id="footDialog" aria-label="仙林挑战赛">
 <button id="footClose" class="cross" aria-label="关闭">×</button>
-<header><strong>仙林挑战赛 · 仅限手机</strong><h2 id="footTitle">不用青桔<br>能跑多远？</h2>
+<div id="footPane"><header><strong>仙林挑战赛 · 仅限手机</strong><h2 id="footTitle">不用青桔<br>能跑多远？</h2>
 <p>单局跑满 2,000 米，点亮「全靠双腿」纪念章</p></header>
 <div id="footStat"><strong>距离 TOP 10</strong><span id="footMine"></span></div>
 <ol id="footList"></ol>
-<button class="primary" id="footGo">不骑车，开跑！</button></dialog>
+<button class="primary" id="footGo">不骑车，开跑！</button></div></dialog>
+<dialog class="snowDialog" id="breezeDialog" aria-label="哦，鲸鲸！">
+<button id="breezeClose" class="cross" aria-label="关闭">×</button>
+<div id="breezePane">正在取邀请函…</div></dialog>
 <dialog id="posterViewer" aria-label="分享大图"><img id="posterLarge" alt="南大酷跑邀请卡"><p>长按图片保存，也可以直接截屏</p><button id="backToEdit">返回编辑</button></dialog>
 <dialog id="shareDialog" class="snowDialog" aria-labelledby="shareTitle">
 <button class="cross" id="shareClose" autofocus aria-label="关闭">×</button><h2 id="shareTitle">分享游戏</h2>
@@ -436,7 +477,7 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 <p>攒够 500 Token，换辆青桔，双击开骑。<br>捡到大闸蟹？接下来 10 秒，横着走！</p>
 <details><summary>鸣谢与出处</summary>
 <p>校园模型 · 3D Warehouse 的 idealist<br><a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/79272cdfd91c8d6befe34d37e82614f5">杜厦图书馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/8103e752976799a16617deafa669fb19">方肇周体育馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/37329114fc3e77604ac52fda7f0a54e9">学生宿舍 1 幢</a></p><p>道路与建筑轮廓 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者 · ODbL</a>　<a href="#" id="odata" download="xianlin-osm.json">下载所用地理数据</a></p><p>参考 <a href="https://nh.nju.edu.cn/xysh/xyfg/xlxq.htm" target="_blank" rel="noopener">南大校园风光</a> · <a href="https://jjc.nju.edu.cn/60485/list.htm" target="_blank" rel="noopener">校区导览图</a> · <a href="https://www.nju.edu.cn/info/1055/439161.htm" target="_blank" rel="noopener">校园巴士</a></p><p>地形 · <a target="_blank" rel="noopener" href="https://open-meteo.com/en/docs/elevation-api">Open-Meteo / Copernicus DEM</a></p></details></dialog>
-<script type="module">import {ranking} from "./assets/rank-WVT6G6KY.js";ranking.init()</script><script type="module" src="./assets/main-SFE4EGB4.js"></script></body></html>
+<script type="module">import {ranking} from "./assets/rank-G74R7KOG.js";ranking.init()</script><script type="module" src="./assets/main-R3PCEYLT.js"></script></body></html>
 
 <!--
 The MIT License
