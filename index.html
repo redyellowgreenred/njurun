@@ -367,7 +367,8 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 .wind svg{width:clamp(62px,19vw,82px);position:absolute;right:54px;top:9px;transform:rotate(-7deg)}
 #breezePane h2{font-size:32px;letter-spacing:3px;margin:5px 0 10px}
 #breezePane .bBody{font-size:14px;line-height:1.5;text-align:left;overflow:auto;max-height:min(54dvh,505px);padding:3px 1px 9px}
-#breezePane .bBody *{touch-action:pan-y;overflow-wrap:anywhere}
+#breezePane,#breezePane *{touch-action:pan-y}
+#breezePane .bBody *{overflow-wrap:anywhere}
 #breezePane .bBody p{font-size:14px;margin:9px 0}
 .bTime{display:flex;align-items:center;justify-content:space-between;font-variant-numeric:tabular-nums;font-size:17px;color:#602785}
 #bRefresh{font-size:14px;padding:9px}
