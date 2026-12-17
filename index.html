@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-QLGFLHNM.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-24UJXGDE.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-FJSHVXH7.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-BLORGSTN.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-34SHG4RD.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-4OVBJOQY.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none}body{margin:0;background:#82c9fa;color:#fff;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;font-weight:700}canvas{position:absolute;inset:0;width:100%;height:100%}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}button:active{transform:translateY(3px)}[hidden]{display:none!important}
 #ui{position:fixed;inset:max(12px,env(safe-area-inset-top)) 0 max(10px,env(safe-area-inset-bottom));pointer-events:none;text-align:center}button,dialog,a{pointer-events:auto}#home{position:absolute;inset:0}
 #logo{position:absolute;left:50%;top:5%;transform:translateX(-50%) rotate(-5deg) skewX(-10deg);font-size:min(17.6vw,11.5vh,104px);font-weight:1000;line-height:1.16;white-space:nowrap;letter-spacing:-.04em;-webkit-text-stroke:.055em #34104b;paint-order:stroke fill;text-shadow:0 .07em #6b3384,0 .12em #30123f,0 .13em .1em #321b4f70;filter:drop-shadow(0 0 2px white)}#logo b{color:#ffe46a;font-weight:inherit}#logo:before,#logo:after{content:"";position:absolute;top:37%;height:.076em;width:.52em;background:white;box-shadow:-.17em .158em #ffd253;left:-.58em;border-radius:50%}#logo:after{left:auto;right:-.6em}
@@ -177,6 +177,24 @@
 #skyRows li span:first-child{color:#76419c}
 #skyRows li.medal span:first-child{background:#ffe399;color:#724120;border-radius:50%;width:28px;line-height:28px;margin:auto}
 @media(max-width:355px){#rankTabs{gap:1px}.skyTitle{padding:12px 7px}.skyTitle b{font-size:16px}.skyTitle span{font-size:11px}}
+#ranking #protectPlayer{position:absolute;left:10px;top:12px;background:#ffffff24;color:white;border-radius:16px;padding:7px;font-size:13px}
+#accountBox{padding:20px 22px}
+#accountBox h3{font-size:22px;margin:0 0 8px}
+#accountBox textarea{width:100%;min-height:104px;resize:vertical;user-select:text;background:#fff;border:2px solid #decae9;padding:12px;border-radius:16px;font:inherit;color:#422352}
+#accountBox div{display:flex;justify-content:space-around}
+#accountBox div button,#nameLogin,#missingLogin{font-size:15px;color:#692886;padding:13px 5px}
+#ranking #accountResult{color:#863765}
+#accountBox input{margin:10px auto}
+#accountHome:not([hidden]){position:absolute;top:0;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;white-space:nowrap;padding:8px 12px;border:2px solid #ecdafe;border-radius:24px;background:linear-gradient(#8651af,#59327e);box-shadow:0 3px #3b1e54;font-size:15px;color:white}
+#accountHome svg{color:#ffdf82}
+#ranking:has(#accountBox:not([hidden])) header{display:none}
+#accountBox h3{color:#602582}
+@media(max-width:440px){
+ #home:has(#accountHome:not([hidden])) #wallet{max-width:32%;padding-inline:6px;font-size:12px}
+ #accountHome:not([hidden]){left:52%;padding-inline:8px;font-size:14px}
+ #home:has(#accountHome:not([hidden])) #rankBtn{padding-inline:10px;font-size:14px}
+}
+@media(max-width:359px){#accountHome svg{display:none}#home:has(#accountHome:not([hidden])) #rankBtn{padding-inline:6px}}
 #home .homeLinks{gap:6px}
 #home .homeLinks button{padding:8px clamp(8px,2.3vw,16px);font-size:14px}
 #home #badges{color:#ffedab;border-color:#ffe197;background:#4e225ae8}
@@ -394,17 +412,28 @@ body.gulou :is(#footEntry,#breezeEntry,#schoolTab){display:none!important}
 <dialog id="ranking" aria-labelledby="rankTitle">
  <header><svg viewBox="0 0 52 46" width="53" height="46" fill="#ffdb69" aria-hidden="true"><path d="M12 4h28v5h10q0 19-16 19l-5 4v5h10v5H13v-5h10v-5l-5-4Q2 28 2 9h10zm0 10H7q1 7 8 9zm28 0-3 9q7-2 8-9z"/><path fill="#a45237" d="m26 8 2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1z"/></svg><h2 id="rankTitle">全校排行榜</h2></header>
  <section id="checking" hidden><p role="status">正在翻点名册…</p><button id="skipCheck">先离线试玩</button></section>
- <section id="missing" hidden><p id="oldPlayer"></p><p>请用上次玩游戏的浏览器打开，或重新连接。原来的全校成绩会保留。</p><button class="primary" id="tryOld">重新连接</button><button id="newPlayer">使用新的匿名身份</button><button id="stayLocal">先离线试玩</button></section>
+ <section id="missing" hidden><p id="oldPlayer"></p><p>请用上次玩游戏的浏览器打开，或重新连接。原来的全校成绩会保留。</p><button class="primary" id="tryOld">重新连接</button><button id="missingLogin" hidden>密码登录 / 找回账号</button><button id="newPlayer">使用新的匿名身份</button><button id="stayLocal">先离线试玩</button></section>
  <form id="naming" hidden>
  <label for="nickname"><span id="nameLabel">同学，怎么称呼你？</span></label>
  <input id="nickname" name="nickname" maxlength="256" autocomplete="off" placeholder="2～12 个字符" required minlength="2">
  <p>昵称和最高分会显示在全校榜上。匿名身份只保留在当前浏览器。</p>
  <div id="badName" role="status"></div><button id="join" class="primary">就叫这个</button>
- <button type="button" id="skipLink">先离线试玩</button></form>
+ <button type="button" hidden id="nameLogin">已有账号？登录或找回</button><button type="button" id="skipLink">先离线试玩</button></form>
+ <form id="accountBox" hidden method="dialog">
+ <h3 id="accountTitle"></h3>
+ <p id="accountHint"></p>
+ <input id="accountName" aria-label="原游戏昵称" placeholder="原游戏昵称" maxlength="256" autocomplete="username">
+ <textarea id="accountWhy" aria-label="找回理由" maxlength="500" placeholder="找回理由（必填）"></textarea>
+ <input type="password" id="accountPassword" aria-label="密码" placeholder="密码" maxlength="128" autocomplete="new-password">
+ <input type="password" id="accountConfirm" aria-label="再次输入密码" placeholder="再次输入密码" maxlength="128" autocomplete="new-password">
+ <p id="accountResult" role="status"></p>
+ <button class="primary" id="accountSubmit">保存密码</button>
+ <div><button type="button" id="accountSwitch">换账号</button><button type="button" id="accountRecover">人工找回</button><button type="button" id="accountStatus">申请进度</button><button type="button" id="accountBack">返回</button></div>
+ </form>
  <section id="disconnected" hidden><p>暂时连不上全校榜</p><button class="primary" id="retryLink">重新连接</button><button id="localPlay">先离线试玩</button></section>
  <section id="leaders" hidden>
  <button aria-label="关闭排行榜" id="closeBoard">×</button>
- <nav id="rankTabs"><button id="individualTab" aria-pressed="true">个人榜</button><button id="dayTab" aria-pressed="false">手机日榜</button><button id="schoolTab" aria-pressed="false">学院榜</button><button id="skyTab" aria-pressed="false">神仙榜</button></nav>
+ <button type="button" id="protectPlayer" hidden>账号保护</button><nav id="rankTabs"><button id="individualTab" aria-pressed="true">个人榜</button><button id="dayTab" aria-pressed="false">手机日榜</button><button id="schoolTab" aria-pressed="false">学院榜</button><button id="skyTab" aria-pressed="false">神仙榜</button></nav>
  <div id="skyPane" hidden>
   <div class="skyTitle"><b>神仙榜 <i>TOP 50</i></b><span>本榜分数不计入学院榜</span></div>
   <div id="skyNote" role="status"></div><ol id="skyRows" aria-label="最高提交分"></ol>
@@ -445,7 +474,7 @@ body.gulou :is(#footEntry,#breezeEntry,#schoolTab){display:none!important}
 <p class="feed">如果觉得好玩的话，可以支持一下作者哟，作者想要被投喂token呜呜呜～</p>
 <img loading="lazy" decoding="async" src="./assets/support-b5ac102ed917.jpg" alt="微信支付收款码" width="1259" height="1714"></dialog>
 <div id="ui" hidden>
-<div id="count" hidden></div><div id="home"><button class="small" id="wallet" aria-label="Token 商店和玩家记录"><span id="tok"></span><svg viewBox="0 0 26 22" aria-hidden="true"><circle cx="6" cy="15" r="4.5"/><circle cx="20" cy="15" r="4.5"/><path d="M6 15l4-9 4 9 4-8H9m5 8H6M8 4h4m8 11L17 3h4"/></svg><span id="stockCount"></span></button><button id="rankBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Zm0 2H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v6m-5 1h10"/></svg>仙林榜</button><div id="letters" hidden></div><div id="best"></div><div id="logo">南大<b>酷跑</b></div><button id="location" aria-label="切换校区">仙林校区　⇄</button>
+<div id="count" hidden></div><div id="home"><button class="small" id="wallet" aria-label="Token 商店和玩家记录"><span id="tok"></span><svg viewBox="0 0 26 22" aria-hidden="true"><circle cx="6" cy="15" r="4.5"/><circle cx="20" cy="15" r="4.5"/><path d="M6 15l4-9 4 9 4-8H9m5 8H6M8 4h4m8 11L17 3h4"/></svg><span id="stockCount"></span></button><button id="accountHome" type="button" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m12 2 9 4v6q-1 7-9 10Q4 19 3 12V6Z"/><path d="m8 12 3 3 5-6"/></svg>账号保护</button><button id="rankBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Zm0 2H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v6m-5 1h10"/></svg>仙林榜</button><div id="letters" hidden></div><div id="best"></div><div id="logo">南大<b>酷跑</b></div><button id="location" aria-label="切换校区">仙林校区　⇄</button>
 <div id="bottom"><button id="start"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2M2 8v6m20-6v6"/></svg>点开手机</button><div id="help"></div><nav id="techLinks"><button id="policy"><b>&gt;_</b> 反作弊声明</button><button id="hackHall">脚本名人堂 <b>↗</b></button></nav><div class="homeLinks"><button id="walk" class="small">校园漫游</button><button class="small" id="badges">成就</button><button class="small" id="author">作者说明</button></div></div>
 <button id="footEntry"><b aria-hidden="true">👟</b>仙林挑战赛</button>
 <button id="breezeEntry"><b aria-hidden="true">🐳</b>哦，鲸鲸！<small>限时抽奖</small></button><button id="shareGame" aria-label="分享游戏"><svg viewBox="0 0 24 24" width="25" height="25" stroke="#fff6b6" stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 15V3M7 8l5-5 5 5M5 12v7q0 2 2 2h10q2 0 2-2v-7"/></svg>分享</button><button id="outfit"><svg viewBox="0 0 32 32" fill="#90e2cf" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M10 4 2 9l3 8 4-2v13h14V15l4 2 3-8-8-5a6 6 0 0 1-12 0Z"/></svg>角色</button><button id="about" class="round" aria-label="南大酷跑">i</button><div id="actions"><button id="sound" class="round" aria-label="音效开关">♪</button></div></div>
@@ -481,7 +510,7 @@ body.gulou :is(#footEntry,#breezeEntry,#schoolTab){display:none!important}
 <p>攒够 500 Token，换辆青桔，双击开骑。<br>捡到大闸蟹？接下来 10 秒，横着走！</p>
 <details><summary>鸣谢与出处</summary>
 <p>校园模型 · 3D Warehouse 的 idealist<br><a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/79272cdfd91c8d6befe34d37e82614f5">杜厦图书馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/8103e752976799a16617deafa669fb19">方肇周体育馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/37329114fc3e77604ac52fda7f0a54e9">学生宿舍 1 幢</a></p><p>道路与建筑轮廓 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者 · ODbL</a>　<a href="#" id="odata" download="xianlin-osm.json">下载所用地理数据</a></p><p>参考 <a href="https://nh.nju.edu.cn/xysh/xyfg/xlxq.htm" target="_blank" rel="noopener">南大校园风光</a> · <a href="https://jjc.nju.edu.cn/60485/list.htm" target="_blank" rel="noopener">校区导览图</a> · <a href="https://www.nju.edu.cn/info/1055/439161.htm" target="_blank" rel="noopener">校园巴士</a></p><p>地形 · <a target="_blank" rel="noopener" href="https://open-meteo.com/en/docs/elevation-api">Open-Meteo / Copernicus DEM</a></p></details></dialog>
-<script type="module">import {ranking} from "./assets/rank-QLGFLHNM.js";ranking.init()</script><script type="module" src="./assets/main-FJSHVXH7.js"></script></body></html>
+<script type="module">import {ranking} from "./assets/rank-BLORGSTN.js";ranking.init()</script><script type="module" src="./assets/main-4OVBJOQY.js"></script></body></html>
 
 <!--
 The MIT License
