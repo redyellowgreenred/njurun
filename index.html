@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-J2R627W3.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-T4OU4A35.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-HAME5B4C.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>南大酷跑 · 仙林校区</title><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#59266b"><link rel="preload" as="image" href="./assets/room-424dc9c6dcfc.webp"><link rel="modulepreload" href="./assets/rank-NLPW3UGU.js"><link rel="modulepreload" href="./assets/cloud-client-R3XWI2E4.js"><link rel="modulepreload" href="./assets/chunk-ULUC4VEE.js"><link rel="modulepreload" href="./assets/chunk-2WG46M4Y.js"><link rel="modulepreload" href="./assets/chunk-424SC5DM.js"><link rel="modulepreload" href="./assets/main-B2NK3R65.js"><style>:root{--room:url(./assets/room-424dc9c6dcfc.webp)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none}body{margin:0;background:#82c9fa;color:#fff;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow:hidden;font-weight:700}canvas{position:absolute;inset:0;width:100%;height:100%}button{font:inherit;cursor:pointer;color:inherit;border:0;background:none}button:active{transform:translateY(3px)}[hidden]{display:none!important}
 #ui{position:fixed;inset:max(12px,env(safe-area-inset-top)) 0 max(10px,env(safe-area-inset-bottom));pointer-events:none;text-align:center}button,dialog,a{pointer-events:auto}#home{position:absolute;inset:0}
 #logo{position:absolute;left:50%;top:5%;transform:translateX(-50%) rotate(-5deg) skewX(-10deg);font-size:min(17.6vw,11.5vh,104px);font-weight:1000;line-height:1.16;white-space:nowrap;letter-spacing:-.04em;-webkit-text-stroke:.055em #34104b;paint-order:stroke fill;text-shadow:0 .07em #6b3384,0 .12em #30123f,0 .13em .1em #321b4f70;filter:drop-shadow(0 0 2px white)}#logo b{color:#ffe46a;font-weight:inherit}#logo:before,#logo:after{content:"";position:absolute;top:37%;height:.076em;width:.52em;background:white;box-shadow:-.17em .158em #ffd253;left:-.58em;border-radius:50%}#logo:after{left:auto;right:-.6em}
@@ -195,6 +195,49 @@
  #home:has(#accountHome:not([hidden])) #rankBtn{padding-inline:10px;font-size:14px}
 }
 @media(max-width:359px){#accountHome svg{display:none}#home:has(#accountHome:not([hidden])) #rankBtn{padding-inline:6px}}
+#home #breezeEntry{color:#fff;border-color:#fff3b9;background:linear-gradient(145deg,#9551cc,#512476);box-shadow:0 4px #341443;gap:5px}
+#breezeEntry b{display:block;transform:rotate(-12deg);color:#ffe57b}
+#home #breezeEntry small{color:#ffe57b}
+#shufflePanel{width:min(94vw,445px);max-height:91dvh;padding:0;overflow:auto;overscroll-behavior:contain;background:#fff9ec;color:#3b1e56;text-align:left}
+#shufflePanel,#shufflePanel *{touch-action:pan-y}
+#shufflePanel header{background:radial-gradient(ellipse at right bottom,#924ec1,transparent 74%),#452063;color:white;position:relative;isolation:isolate;padding:19px 18px 16px;overflow:hidden}
+#shufflePanel header:after{content:'⚄';font:115px/1 sans-serif;position:absolute;right:26px;top:10px;transform:rotate(16deg);color:#ffe276;text-shadow:0 6px #aa5c39;z-index:-1}
+#shufflePanel .cross{z-index:2}
+#shufflePanel header b{color:#ffe078;font-size:14px}
+#shufflePanel header h2{font-size:32px;letter-spacing:.06em;margin:3px 0 10px;color:white;line-height:1.2}
+#shufflePanel header p{margin:0;color:white;font-size:14px}
+#shufflePanel .sheet{padding:12px 14px}
+#shuffleDeck{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#shuffleDeck div{border:1px solid #ecd9ef;box-shadow:0 2px #e9d8ec;border-radius:13px;background:white;padding:8px;color:#54236e}
+#shuffleDeck i{font:900 19px/24px system-ui;display:inline-block;text-align:center;width:24px;border-radius:8px;color:#53276b;background:#e3d3ff;margin-right:6px}
+#shuffleDeck div:nth-child(4n+2) i,#shuffleDeck div:nth-child(4n+3) i{background:#ffe585}
+#shuffleDeck strong{font-size:15px}
+#shuffleDeck span{display:block;font-size:12px;margin-top:4px;color:#684f76;font-weight:600}
+#shufflePanel .chart{display:flex;align-items:baseline;justify-content:space-between;margin:18px 0 7px;font-size:16px}
+#shuffleMine{font-size:13px;color:#805592}
+#shuffleList{list-style:none;margin:0;padding:8px 10px;background:#f1e9fc;border-radius:14px;font-size:14px}
+#shuffleList li{display:grid;grid-template-columns:28px 1fr auto;line-height:2.35;border-bottom:1px solid #ffffffa8;gap:4px}
+#shuffleList li span:nth-child(2){overflow-wrap:anywhere}
+#shuffleList li:nth-child(-n+3) span:first-child{color:#b55717}
+#shufflePanel footer{padding:8px 14px 16px;position:sticky;bottom:0;background:#fff9ec}
+#shuffleGo{width:100%;font-size:20px}
+#shuffleHud:not([hidden]){position:absolute;left:0;right:0;margin:auto;bottom:6%;display:flex;align-items:center;gap:10px;width:max-content;max-width:96%;padding:7px 13px;border:2px solid #fff6c5;border-radius:19px;background:#412057ef;box-shadow:0 4px #2310398c;text-align:left;font-size:17px;line-height:1.25;color:white;text-shadow:none}
+#shuffleIcon{font:900 28px/36px system-ui;width:36px;text-align:center;background:#fff1c3;color:#532373;border-radius:11px}
+#shuffleHow{font-size:13px;display:block}
+#shuffleTime{font-size:21px;color:#ffe273}
+#shuffleHud[data-state=soon]{background:#ffda5b;color:#42195b;border-color:white}
+#shuffleHud[data-state=soon] #shuffleTime{color:#592275;font-size:26px}
+#shuffleHud[data-state=on]{background:#64249cef}
+#shuffleHud[data-state=rest] #shuffleHow{display:none}
+@media(max-height:520px){#shuffleHud:not([hidden]){bottom:2%;font-size:14px;padding:4px 8px}#shufflePanel header{padding-block:10px}}
+
+#shufflePanel .shuffleMath{text-align:center;color:#704e78;font-size:13px;line-height:1.55;margin:13px auto 6px}
+
+#shuffleHud:after{content:'';height:3px;position:absolute;bottom:-2px;border-radius:4px;left:9%;width:calc(var(--remaining) * .82);background:#ffdf63;transition:width .28s}
+#shuffleHud[data-state=soon]:after{background:#fff}
+#shufflePanel[open] header:after{animation:rollDie .54s cubic-bezier(.22,.8,.3,1.3)}
+@keyframes rollDie{from{transform:translate(35px,-30px) rotate(112deg) scale(.6)}}
+@media(prefers-reduced-motion:reduce){#shufflePanel[open] header:after{animation:none}}
 #home .homeLinks{gap:6px}
 #home .homeLinks button{padding:8px clamp(8px,2.3vw,16px);font-size:14px}
 #home #badges{color:#ffedab;border-color:#ffe197;background:#4e225ae8}
@@ -406,7 +449,7 @@ dialog.snowDialog{margin:auto;background:#fffaf2;color:#38224f;padding:22px;bord
 #bGo{margin-bottom:4px}
 @media(max-height:540px){#breezePane .bBody{max-height:none}#footDialog,#breezeDialog{touch-action:pan-y}}
 #home #location{line-height:1.3;letter-spacing:.08em;border:1px solid #fff9;background:#361b55db;color:#fff7dd;border-radius:24px;font-weight:700;padding:6px 15px;box-shadow:0 3px 0 #27143770;pointer-events:auto;cursor:pointer;min-height:32px}
-body.gulou :is(#footEntry,#breezeEntry,#schoolTab){display:none!important}
+body.gulou :is(#footEntry,#schoolTab){display:none!important}
 
 </style></head><body>
 <dialog id="ranking" aria-labelledby="rankTitle">
@@ -477,11 +520,16 @@ body.gulou :is(#footEntry,#breezeEntry,#schoolTab){display:none!important}
 <div id="count" hidden></div><div id="home"><button class="small" id="wallet" aria-label="Token 商店和玩家记录"><span id="tok"></span><svg viewBox="0 0 26 22" aria-hidden="true"><circle cx="6" cy="15" r="4.5"/><circle cx="20" cy="15" r="4.5"/><path d="M6 15l4-9 4 9 4-8H9m5 8H6M8 4h4m8 11L17 3h4"/></svg><span id="stockCount"></span></button><button id="accountHome" type="button" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m12 2 9 4v6q-1 7-9 10Q4 19 3 12V6Z"/><path d="m8 12 3 3 5-6"/></svg>账号保护</button><button id="rankBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Zm0 2H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v6m-5 1h10"/></svg>仙林榜</button><div id="letters" hidden></div><div id="best"></div><div id="logo">南大<b>酷跑</b></div><button id="location" aria-label="切换校区">仙林校区　⇄</button>
 <div id="bottom"><button id="start"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2M2 8v6m20-6v6"/></svg>点开手机</button><div id="help"></div><nav id="techLinks"><button id="policy"><b>&gt;_</b> 反作弊声明</button><button id="hackHall">脚本名人堂 <b>↗</b></button></nav><div class="homeLinks"><button id="walk" class="small">校园漫游</button><button class="small" id="badges">成就</button><button class="small" id="author">作者说明</button></div></div>
 <button id="footEntry"><b aria-hidden="true">👟</b>仙林挑战赛</button>
-<button id="breezeEntry"><b aria-hidden="true">🐳</b>哦，鲸鲸！<small>限时抽奖</small></button><button id="shareGame" aria-label="分享游戏"><svg viewBox="0 0 24 24" width="25" height="25" stroke="#fff6b6" stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 15V3M7 8l5-5 5 5M5 12v7q0 2 2 2h10q2 0 2-2v-7"/></svg>分享</button><button id="outfit"><svg viewBox="0 0 32 32" fill="#90e2cf" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M10 4 2 9l3 8 4-2v13h14V15l4 2 3-8-8-5a6 6 0 0 1-12 0Z"/></svg>角色</button><button id="about" class="round" aria-label="南大酷跑">i</button><div id="actions"><button id="sound" class="round" aria-label="音效开关">♪</button></div></div>
+<button id="breezeEntry"><b aria-hidden="true">⚄</b>随机挑战<small>15 秒一轮</small></button><button id="shareGame" aria-label="分享游戏"><svg viewBox="0 0 24 24" width="25" height="25" stroke="#fff6b6" stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 15V3M7 8l5-5 5 5M5 12v7q0 2 2 2h10q2 0 2-2v-7"/></svg>分享</button><button id="outfit"><svg viewBox="0 0 32 32" fill="#90e2cf" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M10 4 2 9l3 8 4-2v13h14V15l4 2 3-8-8-5a6 6 0 0 1-12 0Z"/></svg>角色</button><button id="about" class="round" aria-label="南大酷跑">i</button><div id="actions"><button id="sound" class="round" aria-label="音效开关">♪</button></div></div>
 <section id="fitting" hidden aria-labelledby="fittingTitle"><h2 id="fittingTitle">选择主角</h2><div id="catHint" hidden>在路上碰到我，就陪你跑 10 秒喵～</div><button id="cancelLook" aria-label="取消">×</button><button id="winterTry">试穿冬装</button><button id="spin">↻ 转个身</button><nav><button id="classicLook">小词</button><button id="ponyLook">小元</button><button id="frogLook">奶蛙</button><button id="catLook">喵喵喵</button><button id="choose">就选你！</button></nav></section>
-<div id="hud" hidden><div id="bar"><div id="meter"></div><div id="gold"></div><button class="round" id="pause" aria-label="暂停">Ⅱ</button></div><div id="place"></div><div id="speed"></div><div id="weather"></div><div id="hunt" hidden></div><div id="powers"><div id="warning" hidden></div><div id="giftTime" hidden></div><div id="crab" hidden></div><div id="bikeHud" hidden></div><div id="itemNote" hidden></div><div id="jackpot" hidden>+520</div></div><div id="race" hidden><span id="estimate" hidden></span><span id="raceStar" hidden>✦</span><span id="raceText" hidden></span></div><div id="tip" hidden></div></div>
+<div id="hud" hidden><div id="shuffleHud" hidden><b id="shuffleIcon"></b><div><strong id="shuffleWhat"></strong><span id="shuffleHow"></span></div><b id="shuffleTime"></b></div><div id="bar"><div id="meter"></div><div id="gold"></div><button class="round" id="pause" aria-label="暂停">Ⅱ</button></div><div id="place"></div><div id="speed"></div><div id="weather"></div><div id="hunt" hidden></div><div id="powers"><div id="warning" hidden></div><div id="giftTime" hidden></div><div id="crab" hidden></div><div id="bikeHud" hidden></div><div id="itemNote" hidden></div><div id="jackpot" hidden>+520</div></div><div id="race" hidden><span id="estimate" hidden></span><span id="raceStar" hidden>✦</span><span id="raceText" hidden></span></div><div id="tip" hidden></div></div>
 <div id="tour" hidden><button id="look" class="small">切换视角</button><button id="next" class="small">下一处地标</button></div>
 <div id="panel" hidden><div class="card"><h2 id="result"></h2><div id="stats"></div><div id="letter" hidden><b>退学通知书</b><span>两千米，零 Token。<br>没有token的学生应该立即退学</span><i>＋1</i></div><div id="recap" hidden><div id="recordBest"></div><div class="runNumbers"><div><b id="runMeters"></b>距离（米）</div><div><b id="runTokens"></b>Token</div><div id="passed"></div></div><div id="gap"></div><div id="mood"></div></div><button id="rankStatus" hidden></button><canvas id="mini" width="780" height="500" aria-label="仙林校区路线图"></canvas><button id="again" class="primary"></button><button id="back" class="small">返回首页</button></div></div></div>
+<dialog class="snowDialog" id="shufflePanel" aria-label="随机挑战">
+<button class="cross" id="shuffleClose" aria-label="关闭">×</button>
+<header><b id="shuffleCampus"></b><h2>随机挑战</h2><p>正常跑 5 秒，随机变招 10 秒。<br>提前 3 秒报幕，看看你能扛几轮！</p></header>
+<div class="sheet"><div id="shuffleDeck"></div><p class="shuffleMath">每米 1 分，每枚 Token 加 10 分。<br>青桔和道具照常用，捡到的 Token 都归你！</p><div class="chart"><strong>挑战积分 · TOP 20</strong><span id="shuffleMine"></span></div><ol id="shuffleList"></ol></div>
+<footer><button class="primary" id="shuffleGo">掷个骰子，开跑！</button></footer></dialog>
 <dialog class="snowDialog" id="footDialog" aria-label="仙林挑战赛">
 <button id="footClose" class="cross" aria-label="关闭">×</button>
 <div id="footPane"><header><strong>仙林挑战赛 · 仅限手机</strong><h2 id="footTitle">不用青桔<br>能跑多远？</h2>
@@ -510,7 +558,7 @@ body.gulou :is(#footEntry,#breezeEntry,#schoolTab){display:none!important}
 <p>攒够 500 Token，换辆青桔，双击开骑。<br>捡到大闸蟹？接下来 10 秒，横着走！</p>
 <details><summary>鸣谢与出处</summary>
 <p>校园模型 · 3D Warehouse 的 idealist<br><a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/79272cdfd91c8d6befe34d37e82614f5">杜厦图书馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/8103e752976799a16617deafa669fb19">方肇周体育馆</a> · <a target="_blank" rel="noopener" href="https://3dwarehouse.sketchup.com/model/37329114fc3e77604ac52fda7f0a54e9">学生宿舍 1 幢</a></p><p>道路与建筑轮廓 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者 · ODbL</a>　<a href="#" id="odata" download="xianlin-osm.json">下载所用地理数据</a></p><p>参考 <a href="https://nh.nju.edu.cn/xysh/xyfg/xlxq.htm" target="_blank" rel="noopener">南大校园风光</a> · <a href="https://jjc.nju.edu.cn/60485/list.htm" target="_blank" rel="noopener">校区导览图</a> · <a href="https://www.nju.edu.cn/info/1055/439161.htm" target="_blank" rel="noopener">校园巴士</a></p><p>地形 · <a target="_blank" rel="noopener" href="https://open-meteo.com/en/docs/elevation-api">Open-Meteo / Copernicus DEM</a></p></details></dialog>
-<script type="module">import {ranking} from "./assets/rank-J2R627W3.js";ranking.init()</script><script type="module" src="./assets/main-HAME5B4C.js"></script></body></html>
+<script type="module">import {ranking} from "./assets/rank-NLPW3UGU.js";ranking.init()</script><script type="module" src="./assets/main-B2NK3R65.js"></script></body></html>
 
 <!--
 The MIT License
