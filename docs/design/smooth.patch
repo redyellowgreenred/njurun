@@ -1,0 +1,108 @@
+--- a/main.js
++++ b/main.js
+@@ -93,2 +93,4 @@
+  root.traverse(node=>{node.matrixAutoUpdate=false;node.matrixWorldAutoUpdate=false})
++ // Only immutable roots passed here. Gulou streaming cells are not frozen.
++ root.updateMatrixWorld=()=>{}
+ }
+@@ -99,7 +101,12 @@
+ const loaded=[],loader=new T.TextureLoader
+-function building(key,x,y,n,a,scale=1){
+-let parent=group(scene,x,y,-n),model=models[key]
++// Yield between groups of parts so a newly fetched landmark cannot monopolize a frame.
++const nextSlice=()=>new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)))
++async function building(key,x,y,n,a,scale=1){
++let parent=new T.Group(),model=models[key]
++parent.position.set(x,y,-n)
+ parent.rotation.y=a;parent.scale.setScalar(scale)
+ let ts=model.textures.map(u=>{if(!u)return null;let t;loaded.push(new Promise(resolve=>{t=loader.load(u,resolve,undefined,resolve)}));t.wrapS=t.wrapT=T.RepeatWrapping;t.flipY=false;t.colorSpace=T.SRGBColorSpace;t.anisotropy=2;return t})
++let sliceStart=performance.now()
+ for(let [i,col,v,f,uv] of model.parts){
++ if(performance.now()-sliceStart>1.8){await nextSlice();sliceStart=performance.now()}
+  let g=new T.BufferGeometry;g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.setIndex(f);if(uv)g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.computeVertexNormals()
+@@ -115,3 +122,3 @@
+   }
+-  const node=building(key,...args)
++  const node=await building(key,...args);scene.add(node)
+   drape(node);freezeMap(node)
+@@ -544,2 +551,3 @@
+  mesh(g,plane,face,0,2.95,.075,w,w*.386)
++ weld(g)
+ }
+@@ -587,2 +595,3 @@
+  for(let j=0;j<5;j++)mesh(g,cube,0xc6bfb6,0,.075*j,3-j*.5,w+3,.14*j+.12,.56)
++ weld(g)
+ }
+@@ -633,4 +642,4 @@
+ const paint=new T.MeshLambertMaterial({vertexColors:true})
+-function weld(parent,except=[]){
+- const parts=parent.children.filter(m=>m.isMesh&&m.material.isMeshLambertMaterial&&!m.material.map&&!m.material.vertexColors&&!except.includes(m))
++function weld(parent,except=[],unlit=null){
++ const parts=parent.children.filter(m=>m.isMesh&&(unlit?m.material===unlit:m.material.isMeshLambertMaterial)&&!m.material.map&&!m.material.vertexColors&&!except.includes(m))
+  if(parts.length<2)return
+@@ -656,3 +665,3 @@
+  geo.setIndex(indices)
+- mesh(parent,geo,paint,0,0,0)
++ mesh(parent,geo,unlit?new T.MeshBasicMaterial({vertexColors:true}):paint,0,0,0)
+ }
+@@ -1251,2 +1260,3 @@
+   mesh(g,cube,light,side*.33,y,.34,.88,.17,.08).rotation.z=side*.6
++ weld(g,[],light)
+  mesh(g,cube,sun,0,1.59,.22,2.18,.38,.33)
+@@ -1401,2 +1411,3 @@
+ function powerFrame(){
++ if(!crab&&!breakTime&&!shield.visible&&!fragments[0].visible&&$('crab').hidden)return
+  shield.visible=crab>0;shield.material.opacity=.13+.07*sin(clock*12)
+@@ -1714,4 +1725,7 @@
+ }
++function hideIfChanged(el,hidden){
++ if(el.hidden!==hidden)el.hidden=hidden
++}
+ function rideHud(){
+- $('warning').hidden=!warning||tour
++ hideIfChanged($('warning'),!warning||tour)
+  if(warning)writeLabel('warning','稳住！ '+Math.ceil(warning)+'s')
+@@ -1720,3 +1734,3 @@
+  let left=Math.ceil((cooldownUntil-Date.now())/1000)
+- $('bikeHud').hidden=tour||!(ride||left>0||data.stock)
++ hideIfChanged($('bikeHud'),tour||!(ride||left>0||data.stock))
+  writeLabel('bikeHud',ride?'青桔 '+Math.ceil(ride)+'s':left>0?'冷却 '+left+'s':'青桔 × '+data.stock+' · 双击')
+@@ -1809,3 +1823,3 @@
+  race.gift('word',clock)
+- $('speech').textContent=praise[wordId];$('speech').hidden=false;untilLine=clock+3.35
++ $('speech').textContent=praise[wordId];$('speech').hidden=false;invalidateSpeech();untilLine=clock+3.35
+  notifyGame('集齐啦！ +500 T')
+@@ -1922,3 +1936,3 @@
+  if(!simulation){race.gift(key,clock)
+- $('speech').textContent=line;$('speech').hidden=false;untilLine=clock+3.35}
++ $('speech').textContent=line;$('speech').hidden=false;invalidateSpeech();untilLine=clock+3.35}
+  if(type===9){magnet=10;return}
+@@ -2869,2 +2883,6 @@
+ const anchor=new V()
++let bubbleWidth=0,bubbleHeight=0
++const invalidateSpeech=()=>{bubbleWidth=0}
++window.addEventListener('resize',invalidateSpeech)
++document.fonts?.addEventListener?.('loadingdone',invalidateSpeech)
+ function chatter(){
+@@ -2880,7 +2898,8 @@
+   }
+-  untilLine=clock+3.35;el.hidden=false
++  untilLine=clock+3.35;el.hidden=false;bubbleWidth=0
+  }
+- if(clock>=untilLine){el.hidden=true;return}
++ if(clock>=untilLine){if(!el.hidden)el.hidden=true;return}
+  head.getWorldPosition(anchor);anchor.y+=.5;anchor.project(cam)
+- const w=el.offsetWidth,h=el.offsetHeight
++ if(!bubbleWidth){bubbleWidth=el.offsetWidth;bubbleHeight=el.offsetHeight}
++ const w=bubbleWidth,h=bubbleHeight
+  const x=max(8,min(innerWidth-w-8,(anchor.x+1)*innerWidth*.5+21))
+@@ -2939,6 +2958,6 @@
+  streamCampus();music(audio,fx&&!tour&&mode==='play');hud();rideHud()
+- sections=sections.filter(a=>a[1]>run);let current=sections.find(a=>run>=a[0]);const note=$('itemNote'),label=messageTTL>0?message:roofBonus>0?'车顶 +3 T':''
++ if(sections.some(a=>a[1]<=run))sections=sections.filter(a=>a[1]>run);let current=sections.find(a=>run>=a[0]);const note=$('itemNote'),label=messageTTL>0?message:roofBonus>0?'车顶 +3 T':''
+  if(note.textContent!==label)note.textContent=label
+- note.hidden=tour||!label
+- let tip=!shuffleRun&&!tour&&!flight&&!party&&!landing&&(run<43||current),el=$('tip');el.hidden=!tip
++ hideIfChanged(note,tour||!label)
++ let tip=!shuffleRun&&!tour&&!flight&&!party&&!landing&&(run<43||current),el=$('tip');hideIfChanged(el,!tip)
+  if(tip)writeLabel('tip',current?current[2]:run<36.4?'沿 Token 起跳，或左右换道':matchMedia('(pointer:coarse)').matches?'现在上滑！':'现在按 ↑ 跳跃！')
