@@ -1,0 +1,32 @@
+/* Two inks, warm paper, school bus yellow. */
+:root{--aub:#291735;--plum:#512568;--stock:#fff8e6;--bus:#ffce48;--edgeInk:0 3px 0 var(--aub)}
+#home button,#panel button,#hud button,dialog button{font-family:inherit;transition:translate .12s,filter .12s}
+#home button:active,#panel button:active,#hud button:active,dialog button:active{translate:0 2px;filter:brightness(.94)}
+button:focus-visible{outline:3px solid #f9bf34;outline-offset:3px}
+#home :is(#footEntry,#breezeEntry,#outfit,#shareGame,#accountHome,#rankBtn,#wallet,#location,#techLinks),#panel #back{
+ border-radius:5px;border:1.5px solid var(--aub);box-shadow:var(--edgeInk);background:var(--stock);color:var(--aub);text-shadow:none;backdrop-filter:none
+}
+#home :is(#wallet,#techLinks,#breezeEntry,#outfit,#shareGame){color:var(--stock);background:var(--plum);border-color:#fff0cb}
+#home #rankBtn,#home #footEntry{background:var(--bus)}
+#home #location{border-radius:2px;box-shadow:inset 0 0 0 2px var(--stock),inset 0 0 0 3px var(--plum),var(--edgeInk);letter-spacing:.14em}
+#home #location:before,#home #location:after{background:var(--plum);width:13px;height:3px}
+#home #footEntry b,#home #breezeEntry b{line-height:0;transform:none}
+#home #footEntry svg,#home #breezeEntry svg{width:42px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#home #start,#panel #again,dialog button.primary{background:var(--bus);color:var(--aub);border:2px solid var(--aub);border-radius:6px;box-shadow:inset 0 2px #fff2ae,0 4px #d98a33,0 6px var(--aub);text-shadow:none;letter-spacing:.08em}
+#home #start:after{content:"";width:15px;height:17px;background:var(--aub);clip-path:polygon(0 0,30% 0,63% 50%,30% 100%,0 100%,32% 50%,44% 50%,75% 0,100% 0,100% 50%,74% 100%,43% 100%,74% 50%,44% 50%,32% 50%)}
+#hud #bar{gap:0}
+#hud :is(#meter,#pause,#gold,#place,#weather,#speed,#hunt),#powers>div:not(#jackpot){font-variant-numeric:tabular-nums;border-radius:3px;background:var(--aub);color:var(--stock);backdrop-filter:none;box-shadow:none;text-shadow:none}
+#hud #meter{border-radius:4px 0 0 4px;border:0;border-left:5px solid var(--bus)}
+#hud #gold{border-radius:0 4px 4px 0;border:0;border-left:1px dashed #fff8e68a;color:#ffe28a}
+#hud #place{background:var(--stock);color:var(--aub);font-weight:800;border-left:5px solid var(--plum)}
+#hud #pause{border:1px solid var(--stock)}
+#hud #warning:not([hidden]),#hud #giftTime:not([hidden]),#hud #bikeHud:not([hidden]){animation:stampIn .26s ease-out}
+#hud #giftTime[data-urgent=true],#hud #warning{background:var(--bus);color:var(--aub)}
+@keyframes stampIn{0%{translate:10px 0;opacity:.1}65%{translate:-3px 0}100%{translate:0 0;opacity:1}}
+#panel .card,#panel.missed .card,dialog#ranking,dialog#shufflePanel,dialog#achievements,dialog#fitting{border:2px solid var(--aub);border-radius:8px;background:var(--stock);color:var(--aub);box-shadow:0 5px var(--aub)}
+#panel:not(.missed) #result{border-bottom:2px dashed #baa992;padding-bottom:9px;color:var(--aub)}
+#panel #back{background:transparent;box-shadow:none;border:none}
+#panel.missed #result,#ranking>header,dialog#shufflePanel>header,dialog#achievements>header,dialog#fitting>header{background:var(--plum);color:var(--stock);border-radius:0;border-bottom:4px solid var(--bus)}
+#panel.missed .runNumbers{border-block:1px dashed #aa9287;border-radius:0;background:none}
+#panel #mini{outline:1px solid #ae9a89;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){#home button,#panel button,#hud button,dialog button{transition:none}#hud #powers>div,#home #start svg{animation:none!important}}

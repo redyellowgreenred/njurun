@@ -1,0 +1,19 @@
+--- a/main.js
++++ b/main.js
+@@ -1116,3 +1116,6 @@
+  }
+- if(type==='bump'){hiss(t,.19,.075,1400,220);tone(146,t,.24,.11,'triangle',73);cueUntil=t+.23;return}
++ if(type==='bump'){
++  t=audio.currentTime
++  tone(294,t+.046,.082,.032,'sine',147)
++  hiss(t,.19,.075,1400,220);tone(146,t,.24,.11,'triangle',73);cueUntil=Math.max(cueUntil,t+.23);return}
+  if(type==='hat')tone(185,t,.51,.093,'triangle',1174)
+@@ -1624,2 +1627,3 @@
+  sound(jump?'lift':'roll',t,jump?.27:.32,.91+Math.random()*.14)
++ if(jump)tone(392,t+.028,.105,.018,'sine',587)
+  if(ride>0)sound('hat',t+.084,.048,jump?1.28:.47)
+@@ -1784,2 +1788,4 @@
+  // A slight overscan keeps the edges of the canvas covered during the kick.
++ const edge=$('bar')
++ edge.animate([{translate:'0 0'},{translate:(side*4)+'px 0',offset:.28},{translate:'0 0'}],{duration:190})
+  const kicks=[[0,0,0],[.12,1,-.46],[.34,-.72,.32],[.56,.44,-.2],[.78,-.2,.08],[1,0,0]]
