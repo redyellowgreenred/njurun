@@ -1,0 +1,22 @@
+/* Printed campus club pins */
+#home{--pin:#472064;--vanilla:#fff5d7}
+#home :is(#wallet,#rankBtn,#accountHome){border-radius:12px 4px;background:#331a48;color:var(--vanilla);border:1px solid #fce9be99;box-shadow:0 2px #291334}
+#home #rankBtn svg,#home #accountHome svg{color:#ffda68}
+#home #location{background:#3c1a56;color:#fff7db;border:1px solid #ffedbd;border-radius:15px 3px;box-shadow:0 3px #301638;padding-inline:16px}
+#home #location:before,#home #location:after{background:#ffda67;width:6px;height:6px;transform:rotate(45deg)}
+#home #techLinks{background:none;border:none;box-shadow:none;text-shadow:0 2px 3px #271132}
+#home #techLinks button{font-size:13px;padding:5px 12px}
+#home #start,#panel #again{border-radius:17px 5px;background:#ffcf45;border:2px solid #fff3c6;box-shadow:inset 0 -4px #f7a531,0 4px #8b4222,0 7px #321442,0 10px 16px #20102c44}
+#home #start:after{width:19px;height:16px;clip-path:polygon(0 0,25% 0,55% 50%,25% 100%,0 100%,30% 50%,0 0,45% 0,70% 0,100% 50%,70% 100%,45% 100%,75% 50%,45% 0)}
+#home #start svg{animation:none;transform:rotate(-12deg)}
+@media(min-height:551px){
+#home :is(#footEntry,#breezeEntry,#shareGame,#outfit){background:none;box-shadow:none;border:none;padding:1px 0;gap:3px;color:#fff9e9;text-shadow:0 2px #2b123b,1px 0 #2b123b,-1px 0 #2b123b,0 -1px #2b123b,0 2px 5px #230b3d;font-weight:900;letter-spacing:.03em}
+#home :is(#shareGame,#outfit){width:54px}
+#home :is(#footEntry,#breezeEntry) b,#home :is(#outfit,#shareGame) svg{display:grid;place-items:center;width:49px;height:46px;box-sizing:border-box;background:var(--pin);color:var(--vanilla);border-radius:16px 9px;box-shadow:0 3px #311642,inset 0 -4px #2b123944;border:2px solid var(--vanilla);margin-bottom:3px}
+#home :is(#shareGame,#outfit) svg{padding:9px;color:var(--pin);background:var(--vanilla);border-color:#482060}
+#home #footEntry b{background:#ffda63;color:#39204e;transform:rotate(-6deg)}
+#home #breezeEntry b{background:#66318d;color:#ffde7d;transform:rotate(5deg)}
+#home #breezeEntry small{background:#36154e;color:#ffe393;text-shadow:none;border-radius:3px;padding:2px 6px;font-size:10px}
+#home #footEntry svg,#home #breezeEntry svg{width:36px}
+}
+@media(max-height:640px) and (min-height:551px){#home #location{translate:0 -6px}#home #start{height:40px}#home #bottom{gap:10px}}
