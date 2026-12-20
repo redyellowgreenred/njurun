@@ -1,0 +1,80 @@
+--- a/main.js
++++ b/main.js
+@@ -292,3 +292,3 @@
+    leaves=mix(leaves,mix(vec3(.38,.091,.008),vec3(1.,.68,.045),smoothstep(.01,.62,lum)),weather.z);
+-   leaves=mix(leaves,mix(vec3(.08,.12,.14),vec3(.94,.98,1.),smoothstep(.015,.31,lum)),ice);
++   leaves=mix(leaves,mix(vec3(.13,.16,.24),vec3(1.,.96,.97),smoothstep(.001,.39,lum)),ice);
+    diffuseColor.rgb=leaves;
+@@ -304,3 +304,6 @@
+ yield
+-const asphalt=texture(512,512,(c,w,h)=>{c.fillStyle='#626677';c.fillRect(0,0,w,h);for(let i=0;i<11000;i++){c.fillStyle=rand()<.5?'#42405130':'#ffffff23';c.fillRect(rand()*w,rand()*h,1+rand(),1+rand())}})
++const asphalt=texture(512,512,(c,w,h)=>{
++ const wash=c.createLinearGradient(0,0,w,0)
++ for(const [at,color] of [[0,'#44485f'],[.067,'#545977'],[.21,'#686c84'],[.5,'#707388'],[.79,'#686c84'],[.933,'#545977'],[1,'#44485f']])wash.addColorStop(at,color)
++ c.fillStyle=wash;c.fillRect(0,0,w,h);for(let i=0;i<11000;i++){c.fillStyle=rand()<.5?'#42405124':'#ffffff18';c.fillRect(rand()*w,rand()*h,1+rand(),1+rand())}})
+ asphalt.wrapS=asphalt.wrapT=T.RepeatWrapping
+@@ -698,2 +701,11 @@
+   weld(far);weld(bus)
++  // Bake ambient shade and a sky tint straight into existing vertex colours.
++  for(const model of [far,bus]){
++   const {position,color}=model.children.at(-1).geometry.attributes
++   for(let k=0;k<color.count;k++){
++    const y=position.getY(k),sky=Math.max(0,Math.min(1,(y-1.4)/1.12))
++    const light=y<.6?.74:y<1.35?.94:.68+.32*sky
++    color.setXYZ(k,color.getX(k)*light,color.getY(k)*light,color.getZ(k)*light+.024*sky)
++   }
++  }
+   pairDetail(bus.children.at(-1).geometry,far.children.at(-1).geometry)
+@@ -788,2 +800,8 @@
+ 
++// One glass and sign set for short, parked and articulated buses.
++const fleet=new Map()
++function decal(text,bg,fg,font){
++ if(!fleet.has(text))fleet.set(text,label(text,1,1,bg,fg,font))
++ return fleet.get(text)
++}
+ function bus(){
+@@ -798,6 +816,23 @@
+  rounded(p,0x642783,0,2.594,0,2.141,.066,4.98,.03)
+- const windshield=new T.MeshBasicMaterial({map:texture(512,256,(c,w,h)=>{
+- let grad=c.createLinearGradient(0,0,0,h);grad.addColorStop(0,'#162139');grad.addColorStop(.65,'#356186');grad.addColorStop(1,'#173447')
+- c.fillStyle=grad;c.fillRect(0,0,w,h);c.fillStyle='#ffffff20';c.beginPath();c.moveTo(10,h);c.lineTo(207,4);c.lineTo(313,4);c.lineTo(130,h);c.fill();c.fillRect(375,0,8,h)
++ const windshield=fleet.get("windshield")||new T.MeshBasicMaterial({map:texture(512,256,(c,w,h)=>{
++ const glass=c.createLinearGradient(0,0,0,h)
++ glass.addColorStop(0,'#1d233d');glass.addColorStop(.54,'#527da0');glass.addColorStop(1,'#1c3149')
++ c.fillStyle=glass;c.fillRect(0,0,w,h)
++ // Seats, headrests, poles and dashboard are painted behind the reflection.
++ for(const x of [35,175,315,455]){
++  c.fillStyle='#243352'
++  c.fillRect(x-43,145,86,106)
++  c.fillStyle='#7c7396';c.fillRect(x-27,146,54,12)
++ }
++ c.fillStyle='#f3c773';for(const x of [106,400])c.fillRect(x,0,5,204)
++ c.fillStyle='#18223a';c.fillRect(0,213,w,43)
++ c.fillStyle='#a9dafa35'
++ for(const [x,d] of [[10,86],[112,20],[298,60]]){
++  c.beginPath();c.moveTo(x,h);c.lineTo(x+157,0);c.lineTo(x+d+157,0);c.lineTo(x+d,h);c.fill()
++ }
++ c.strokeStyle='#22213a';c.lineWidth=12;c.strokeRect(0,0,w,h)
++ c.fillStyle='#fff4c4';c.fillRect(17,20,65,43)
++ c.fillStyle='#502654';c.font='bold 30px sans-serif';c.fillText('01',33,52)
+  })})
++ fleet.set("windshield",windshield)
+  mesh(p,plane,windshield,0,1.766,2.479,1.9,.934)
+@@ -810,4 +845,4 @@
+  }
+- mesh(p,plane,label('南大校园巴士',1,1,'#131d2d','#ff643e','sans-serif'),0,2.371,2.485,1.82,.265)
+- mesh(p,plane,label('南 京 大 学',1,1,'#f5f8ff','#552881','serif'),0,.92,2.516,1.13,.219)
++ mesh(p,plane,decal('南大校园巴士','#131d2d','#ff643e','sans-serif'),0,2.371,2.485,1.82,.265)
++ mesh(p,plane,decal('南 京 大 学','#f5f8ff','#552881','serif'),0,.92,2.516,1.13,.219)
+  for(let d of [-1,1]){
+@@ -817,3 +852,3 @@
+   rounded(p,0x252336,d*1.114,2.236,2.218,.147,.361,.17,.046)
+-  for(let j=0;j<5;j++)rounded(p,0x6995ab,d*1.039,1.938,1.91-j*.951,.029,1.064,.795,.01)
++  for(let j=0;j<5;j++)rounded(p,(j%2?0x547895:0x5f85a2),d*1.039,1.938,1.91-j*.951,.029,1.064,.795,.01)
+   for(let j of [-1,1]){
+@@ -822,3 +857,3 @@
+   }
+-  let logo=mesh(p,plane,label('南京大学   校园巴士',1,1,'#ffffff','#643783'),d*1.05,.972,0,2.21,.35);logo.rotation.y=d*PI/2
++  let logo=mesh(p,plane,decal('南京大学   校园巴士','#ffffff','#643783'),d*1.05,.972,0,2.21,.35);logo.rotation.y=d*PI/2
+  }
