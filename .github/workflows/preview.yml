@@ -25,3 +25,5 @@ jobs:
           name: static-preview
           path: candidate/
           retention-days: 3
+      - name: Hold candidates with slower measured frames
+        run: python3 tools/gate.py
