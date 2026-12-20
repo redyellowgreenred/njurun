@@ -1,0 +1,24 @@
+PASS 480 cycles, 8 events, exactly 400 + 800 frames, control mapping
+PASS connected lanes gulou 12367
+PASS connected lanes xianlin 13350
+PASS bike + event 0 and replay
+PASS bike + event 2 and replay
+PASS bike + event 5 and replay
+shuffle settlement xianlin distance
+PASS xianlin verified distance, Token, score, concurrent settlement, wallet 113 8 193
+shuffle settlement gulou distance
+PASS gulou verified distance, Token, score, concurrent settlement, wallet 847 126 2107
+PASS long session without replay
+PASS independent Top 20, normal best unchanged
+PASS BUSY
+PASS LIMIT
+PASS NetworkError
+PASS SCORE
+PASS SIGNED_OUT
+PASS offline
+PASS linked account isolation, local unlocks, no ledger, invalid balance, repeat login
+race and gift tests passed
+combined cake and hunt passed
+100-note pickup plateau and one-second reset passed
+four frame rates and route-bound scoring passed
+bend ratios and cached client passed

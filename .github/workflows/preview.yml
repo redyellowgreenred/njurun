@@ -12,6 +12,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
+      - run: node tests/render.mjs
       - name: Prepare current and previous entry points
         env:
           BASE: ${{ github.event.pull_request.base.sha || '0d46910790907bd8674daac00667b43cff00ef29' }}
