@@ -1,0 +1,12 @@
+shuffle.sql sha256 1bc21fa0df3c52bf4f17bdff411e254917cd70d9d5f2c7637256c26a95a34a2a
+PostgreSQL 17.10
+initial [84526,13,0,null,null,555]
+confirmed_waiters 6
+one_run_six_sessions [84533,12,1,1070,null,555]
+retry_after_commit [84533,12,1,1070,null,555]
+confirmed_waiters 2
+two_distinct_runs [84547,11,3,1590,null,555]
+before_commit_other_session [84547,11,3,1590,null,555]
+rolled_back [84547,11,3,1590,null,555]
+retry_after_rollback [84550,10,4,1590,530,555]
+late_lower_score [84552,10,5,1590,530,555]

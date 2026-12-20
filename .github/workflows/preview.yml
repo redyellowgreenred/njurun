@@ -1,0 +1,26 @@
+name: Candidate and rollback rehearsal
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Prepare current and previous entry points
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || '0d46910790907bd8674daac00667b43cff00ef29' }}
+        run: |
+          node tools/release.mjs "$BASE" candidate
+          node tools/release.mjs "$BASE" previous rollback
+          git show "$BASE:index.html" | cmp - previous/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: static-preview
+          path: candidate/
+          retention-days: 3

@@ -1,0 +1,8 @@
+[{"server_version":"17.10"}]
+{"concurrency":1,"requests":400,"errors":0,"rps":3593.360357619128,"p50":0.23104100000000471,"p95":0.6244590000001153,"p99":1.0972920000001523,"clientCpuMs":76.967,"rssMiB":60.390625}
+{"concurrency":8,"requests":400,"errors":0,"rps":3477.0363480687215,"p50":0.7886250000001382,"p95":4.331208000000061,"p99":57.42141700000002,"clientCpuMs":67.301,"rssMiB":65.484375}
+{"concurrency":32,"requests":400,"errors":0,"rps":10093.35291645666,"p50":3.0046669999999267,"p95":5.813249999999925,"p99":6.907040999999936,"clientCpuMs":30.303,"rssMiB":67}
+{"table":"rank_replay.wallets","rows":2,"roundTrip":true}
+{"table":"nju_shuffle.rounds","rows":600,"roundTrip":true}
+{"table":"nju_shuffle.best","rows":1,"roundTrip":true}
+{"table":"njurun.players","rows":1,"roundTrip":true}
